@@ -1,0 +1,42 @@
+unit_en,unit_th,region,planted_rai,late_share_max,group,reason
+Nakhon Sawan,นครสวรรค์,North,2392683,19.5,reserve,
+Phichit,พิจิตร,North,1708311,21.0,rain,
+Phitsanulok,พิษณุโลก,North,1413559,17.6,rain,
+Chiang Rai,เชียงราย,North,1261086,29.8,reserve,
+Kamphaeng Phet,กำแพงเพชร,North,1210702,21.4,rain,
+Phetchabun,เพชรบูรณ์,North,1145201,38.8,left out,loss file read in W4
+Sukhothai,สุโขทัย,North,1093915,28.2,reserve,
+Phayao,พะเยา,North,628076,26.7,rain,
+Uttaradit,อุตรดิตถ์,North,591430,40.9,reserve,
+Uthai Thani,อุทัยธานี,North,528654,37.0,rain,
+Chiang Mai,เชียงใหม่,North,501883,45.3,reserve,
+Lampang,ลำปาง,North,434220,46.0,rain,
+Tak,ตาก,North,327096,28.4,reserve,
+Nan,น่าน,North,295713,28.9,rain,
+Phrae,แพร่,North,290890,53.1,left out,planted after July
+Mae Hong Son,แม่ฮ่องสอน,North,195871,23.2,reserve,
+Lamphun,ลำพูน,North,104654,44.9,rain,
+Suphan Buri,สุพรรณบุรี,Central,1233240,32.6,reserve,
+Prachin Buri+Sa Kaeo,ปราจีนบุรี+สระแก้ว,Central,1146930,13.6,rain,
+Chai Nat,ชัยนาท,Central,816902,43.5,rain,
+Phra Nakhon Si Ayutthaya,พระนครศรีอยุธยา,Central,779684,21.2,reserve,
+Lopburi,ลพบุรี,Central,756665,28.1,rain,
+Chachoengsao,ฉะเชิงเทรา,Central,620317,27.3,reserve,
+Kanchanaburi,กาญจนบุรี,Central,370979,83.4,left out,planted after July
+Nakhon Nayok,นครนายก,Central,363861,21.9,reserve,
+Ang Thong,อ่างทอง,Central,328040,49.7,rain,
+Saraburi,สระบุรี,Central,321565,44.0,rain,
+Sing Buri,สิงห์บุรี,Central,313076,48.5,reserve,
+Pathum Thani,ปทุมธานี,Central,306807,38.5,reserve,
+Phetchaburi,เพชรบุรี,Central,282247,74.7,left out,planted after July
+Nakhon Pathom,นครปฐม,Central,280761,23.1,rain,
+Ratchaburi,ราชบุรี,Central,237551,86.7,left out,planted after July
+Nonthaburi,นนทบุรี,Central,85839,25.3,left out,"under 100,000 rai"
+Bangkok,กรุงเทพมหานคร,Central,82637,27.1,left out,"under 100,000 rai"
+Chon Buri,ชลบุรี,Central,67088,32.1,left out,"under 100,000 rai"
+Samut Prakan,สมุทรปราการ,Central,18594,13.0,left out,"under 100,000 rai"
+Trat,ตราด,Central,14101,11.8,left out,"under 100,000 rai"
+Chanthaburi,จันทบุรี,Central,13627,17.4,left out,"under 100,000 rai"
+Rayong,ระยอง,Central,11278,44.1,left out,"under 100,000 rai"
+Samut Sakhon,สมุทรสาคร,Central,5031,53.9,left out,"under 100,000 rai"
+Samut Songkhram,สมุทรสงคราม,Central,2223,82.8,left out,"under 100,000 rai"

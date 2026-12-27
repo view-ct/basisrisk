@@ -1,0 +1,49 @@
+power: nine training provinces, 1981-2024. Expected sign negative. Pass: adjusted p < 0.025.
+years with loss data: {'Loei': 44, 'Sakon Nakhon': 44, 'Yasothon': 44, 'Si Sa Ket': 44, 'Surin': 44, 'Buri Ram': 44, 'Maha Sarakham': 44, 'Kalasin': 44, 'Khon Kaen': 44}
+
+MAIN (years 44)
+  I1_total_JulOct      mean rho -0.107  p 0.0998  adj 0.2730  provinces right sign 7/9
+  I2_driest30d         mean rho -0.225  p 0.0039  adj 0.0112  provinces right sign 9/9  PASS
+  I3_dry_run(-)        mean rho -0.176  p 0.0112  adj 0.0562  provinces right sign 7/9
+  I4_total_SepOct      mean rho -0.071  p 0.2146  adj 0.4611  provinces right sign 6/9
+  I5_dry_run_Oct(-)    mean rho -0.181  p 0.0118  adj 0.0493  provinces right sign 8/9
+
+rho by province (MAIN)
+                 I1    I2    I3    I4    I5
+Loei          -0.37 -0.32 -0.08 -0.08 -0.01
+Sakon Nakhon  -0.03 -0.09 -0.09 -0.25 -0.08
+Yasothon       0.10 -0.25 -0.39  0.10 -0.43
+Si Sa Ket     -0.11 -0.17  0.16 -0.04  0.13
+Surin         -0.05 -0.17  0.05  0.10 -0.03
+Buri Ram      -0.06 -0.23 -0.21 -0.08 -0.22
+Maha Sarakham -0.26 -0.46 -0.25 -0.26 -0.25
+Kalasin        0.02 -0.03 -0.35  0.01 -0.36
+Khon Kaen     -0.20 -0.32 -0.43 -0.13 -0.36
+
+detrended (years 44)
+  I1_total_JulOct      mean rho -0.102  p 0.1072  adj 0.2851  provinces right sign 7/9
+  I2_driest30d         mean rho -0.216  p 0.0054  adj 0.0148  provinces right sign 9/9
+  I3_dry_run(-)        mean rho -0.159  p 0.0196  adj 0.0859  provinces right sign 7/9
+  I4_total_SepOct      mean rho -0.073  p 0.2064  adj 0.4328  provinces right sign 6/9
+  I5_dry_run_Oct(-)    mean rho -0.153  p 0.0267  adj 0.1001  provinces right sign 7/9
+
+1981-2010 (years 30)
+  I1_total_JulOct      mean rho -0.106  p 0.1253  adj 0.3674  provinces right sign 5/9
+  I2_driest30d         mean rho -0.234  p 0.0081  adj 0.0227  provinces right sign 9/9
+  I3_dry_run(-)        mean rho -0.127  p 0.0800  adj 0.2712  provinces right sign 7/9
+  I4_total_SepOct      mean rho +0.046  p 0.6766  adj 0.9478  provinces right sign 3/9
+  I5_dry_run_Oct(-)    mean rho -0.132  p 0.0765  adj 0.2487  provinces right sign 5/9
+
+2011-2024 (years 14)
+  I1_total_JulOct      mean rho -0.009  p 0.4860  adj 0.7452  provinces right sign 5/9
+  I2_driest30d         mean rho -0.244  p 0.0967  adj 0.2198  provinces right sign 8/9
+  I3_dry_run(-)        mean rho -0.322  p 0.0249  adj 0.0977  provinces right sign 9/9
+  I4_total_SepOct      mean rho -0.252  p 0.0916  adj 0.2054  provinces right sign 7/9
+  I5_dry_run_Oct(-)    mean rho -0.323  p 0.0305  adj 0.0961  provinces right sign 9/9
+
+without 2010-11 (years 42)
+  I1_total_JulOct      mean rho -0.141  p 0.0453  adj 0.1502  provinces right sign 8/9
+  I2_driest30d         mean rho -0.265  p 0.0009  adj 0.0027  provinces right sign 9/9
+  I3_dry_run(-)        mean rho -0.185  p 0.0078  adj 0.0480  provinces right sign 7/9
+  I4_total_SepOct      mean rho -0.098  p 0.1327  adj 0.3263  provinces right sign 7/9
+  I5_dry_run_Oct(-)    mean rho -0.188  p 0.0091  adj 0.0436  provinces right sign 8/9

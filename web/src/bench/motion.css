@@ -1,0 +1,35 @@
+/* The bars grow once, then the answer appears. Nothing moves for visitors who ask for less motion. */
+@media (prefers-reduced-motion:no-preference){
+  .grow-up,.grow-down{animation:grow .5s cubic-bezier(.2,.8,.3,1) both;transform-box:fill-box}
+  .grow-up{transform-origin:bottom}.grow-down{transform-origin:top}
+  .appear{animation:appear .45s ease-out .75s both}
+  .enter{animation:appear .3s ease-out both}
+}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes appear{from{opacity:0;transform:translateY(6px)}}
+/* The opening is never a picture that stands still: it comes into focus and moves on until the land takes over */
+@media (prefers-reduced-motion:no-preference){.drift{animation:drift 24s cubic-bezier(.3,.1,.6,1) infinite alternate,focus .8s ease-out both}}
+@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.2) translateY(-2.5%)}}@keyframes focus{from{filter:blur(14px)}}
+summary::-webkit-details-marker{display:none}
+/* The twelve fields: the rain of a season as a tube, and flat fields where the 3D land is not shown */
+.dark .land:not(.film) canvas,.dark .still{filter:brightness(.8)}
+.tube{height:clamp(34px,6vh,60px);background:rgb(10 24 38/.55);box-shadow:0 0 0 1px rgb(255 255 255/.75),0 2px 8px rgb(0 0 0/.4)}
+.flat{transition:background-color 2s;background-image:repeating-linear-gradient(90deg,rgb(0 0 0/.16) 0 3px,transparent 3px 9px)}.green{background-color:#55752c}.gold{background-color:#c39a3f}.broken{background-color:#77706a}
+@media (prefers-reduced-motion:reduce){.flat{transition:none}}
+@media (prefers-reduced-motion:no-preference){.appear-now,.landed{animation:appear .4s ease-out both}}
+/* Every press is answered at once: what is pressed gives way a little, what was chosen or finished shows it */
+button,summary,select,label[for],[role=radio],[role=slider]{cursor:pointer}[role=slider]{cursor:grab}[role=slider]:active{cursor:grabbing}[aria-disabled=true]{cursor:not-allowed}
+a,button,summary,label{-webkit-tap-highlight-color:transparent}
+[data-slot=button],.pane,[role=slider]{transition:transform .16s cubic-bezier(.2,.8,.3,1),background-color .18s,color .18s,border-color .18s,box-shadow .18s,opacity .18s}
+nav a:active,summary:active,footer a:active{opacity:.6}
+@media (prefers-reduced-motion:no-preference){
+  [data-slot=button]:active:not([aria-disabled=true]),[role=radio]:active,.press:active{transform:scale(.955)}
+  label.pane:active{transform:scale(.99)}[role=slider]:hover{transform:scale(1.08)}[role=slider]:active{transform:scale(1.22)}
+  .pop{animation:pop .34s cubic-bezier(.3,1.6,.5,1) both}.shake{animation:shake .36s ease-in-out}
+  .enter.back{animation-name:back}.enter.on{animation-name:on}.fill-in{transform-origin:left;animation:fill-in .4s cubic-bezier(.2,.8,.3,1) both}
+  .toast{animation:toast .28s cubic-bezier(.2,1.2,.4,1) both}.turn{animation:turn .36s cubic-bezier(.2,.8,.3,1) both}
+  details[open]>div{animation:appear .24s ease-out both}[data-slot=button]:hover>svg.go{transform:translateX(3px)}[data-slot=button]:hover>svg.home{transform:translateX(-3px)}svg.go,svg.home{transition:transform .18s}
+}
+@keyframes pop{from{transform:scale(.4);opacity:0}}@keyframes shake{25%{transform:translateX(-5px)}50%{transform:translateX(4px)}75%{transform:translateX(-2px)}}
+@keyframes on{from{opacity:0;transform:translateX(22px)}}@keyframes back{from{opacity:0;transform:translateX(-22px)}}@keyframes fill-in{from{transform:scaleX(0)}}
+@keyframes toast{from{opacity:0;transform:translateY(-14px) scale(.96)}}@keyframes turn{from{opacity:0;transform:rotate(-70deg) scale(.6)}}

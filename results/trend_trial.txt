@@ -1,0 +1,69 @@
+Made-up data. What the loss follows is known. The method (basisrisk/trend.py) was fixed before; nothing is
+chosen from this table. No real yields, no loss file, no rain.
+
+300 records for each number of years T. Losses: A about half the years 0; B = A plus a rise of 0.10; C = A with a
+loss of 0.7 in the middle year. Indices (high = bad): noise; real (follows what drives the loss); drifting = plus a
+rise of 2; calendar = the year itself. before = as they are; after = trend taken out of index and loss.
+scored = records with a score; nothing = nothing is left of the index, so no score; error = score cannot be
+worked out. The three shares are of the records scored: luck = share with random_p<=0.05; praised = share the
+tool would praise; follow = index and loss both follow the calendar year. mean loss = median over records of the
+average loss before and after taking out the trend (after clipping at 0), for information.
+
+  T L  index           way     scored  nothing  error    median     luck  praised   follow  loss bef  loss aft
+ 44 A  noise           before     300        0      0    -0.353    0.037    0.000    0.000         -         -
+ 44 A  noise           after      300        0      0    -0.365    0.053    0.000    0.000    0.0430    0.0443
+ 44 A  real            before     300        0      0    +0.323    0.810    0.197    0.010         -         -
+ 44 A  real            after      300        0      0    +0.289    0.790    0.180    0.000    0.0430    0.0443
+ 44 C  noise           before     300        0      0    -0.256    0.050    0.000    0.000         -         -
+ 44 C  noise           after      300        0      0    -0.257    0.053    0.000    0.000    0.0571    0.0585
+ 44 C  real            before     300        0      0    -0.143    0.117    0.053    0.007         -         -
+ 44 C  real            after      300        0      0    -0.146    0.123    0.047    0.000    0.0571    0.0585
+ 44 B  calendar        before     300        0      0    +0.023    0.313    0.023    0.970         -         -
+ 44 B  calendar        after        0      300      0         -        -        -        -    0.0930    0.0930
+ 44 B  drifting noise  before     300        0      0    -0.175    0.163    0.007    0.923         -         -
+ 44 B  drifting noise  after      300        0      0    -0.355    0.050    0.000    0.000    0.0930    0.0930
+ 44 B  drifting real   before     300        0      0    +0.349    0.850    0.257    0.930         -         -
+ 44 B  drifting real   after      300        0      0    +0.295    0.790    0.183    0.000    0.0930    0.0930
+ 30 A  noise           before     300        0      0    -0.380    0.030    0.000    0.010         -         -
+ 30 A  noise           after      300        0      0    -0.403    0.040    0.000    0.000    0.0432    0.0448
+ 30 A  real            before     300        0      0    +0.287    0.633    0.113    0.037         -         -
+ 30 A  real            after      300        0      0    +0.294    0.647    0.083    0.000    0.0432    0.0448
+ 30 C  noise           before     300        0      0    -0.294    0.047    0.000    0.007         -         -
+ 30 C  noise           after      300        0      0    -0.294    0.047    0.000    0.000    0.0648    0.0664
+ 30 C  real            before     300        0      0    -0.209    0.090    0.030    0.033         -         -
+ 30 C  real            after      300        0      0    -0.212    0.087    0.020    0.000    0.0648    0.0664
+ 30 B  calendar        before     300        0      0    +0.044    0.317    0.043    0.933         -         -
+ 30 B  calendar        after        0      300      0         -        -        -        -    0.0932    0.0932
+ 30 B  drifting noise  before     300        0      0    -0.162    0.130    0.007    0.847         -         -
+ 30 B  drifting noise  after      300        0      0    -0.395    0.040    0.000    0.000    0.0932    0.0932
+ 30 B  drifting real   before     300        0      0    +0.409    0.727    0.187    0.867         -         -
+ 30 B  drifting real   after      300        0      0    +0.300    0.643    0.087    0.000    0.0932    0.0932
+
+Median |score after - score before| over the records with both:
+  T L  index             both    median
+ 44 A  noise              300     0.049
+ 44 A  real               300     0.055
+ 44 C  noise              300     0.018
+ 44 C  real               300     0.017
+ 44 B  calendar             0         -
+ 44 B  drifting noise     300     0.192
+ 44 B  drifting real      300     0.141
+ 30 A  noise              300     0.063
+ 30 A  real               300     0.068
+ 30 C  noise              300     0.019
+ 30 C  real               300     0.021
+ 30 B  calendar             0         -
+ 30 B  drifting noise     300     0.210
+ 30 B  drifting real      300     0.167
+
+Fixed before the result.
+PASS   T=44 useless A noise: share with random_p<=0.05 after 0.053 (limit 0.10)
+PASS   T=44 useless C noise: share with random_p<=0.05 after 0.053 (limit 0.10)
+PASS   T=44 useless B drifting noise: share with random_p<=0.05 after 0.050 (limit 0.10)
+PASS   T=44 real index A real: praised share after 0.180 / before 0.197 = 0.915 (at least 0.5)
+PASS   T=44 calendar as index: praised after in 0 records (none allowed)
+PASS   T=30 useless A noise: share with random_p<=0.05 after 0.040 (limit 0.10)
+PASS   T=30 useless C noise: share with random_p<=0.05 after 0.047 (limit 0.10)
+PASS   T=30 useless B drifting noise: share with random_p<=0.05 after 0.040 (limit 0.10)
+PASS   T=30 real index A real: praised share after 0.083 / before 0.113 = 0.735 (at least 0.5)
+PASS   T=30 calendar as index: praised after in 0 records (none allowed)

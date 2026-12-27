@@ -1,0 +1,54 @@
+
+=== total rain ===
+burn cost by province
+               CHIRPS, own terms  POWER, own terms  POWER, CHIRPS terms
+Loei                       0.118             0.127                0.518
+Sakon Nakhon               0.107             0.126                0.593
+Yasothon                   0.131             0.140                0.251
+Si Sa Ket                  0.123             0.112                0.324
+Surin                      0.142             0.099                0.406
+Buri Ram                   0.130             0.119                0.261
+Maha Sarakham              0.138             0.109                0.113
+Kalasin                    0.118             0.129                0.206
+Khon Kaen                  0.136             0.139                0.178
+POWER (own terms) minus CHIRPS burn cost: median +0.003, range -0.043 to +0.020; paid province-years: both 59, CHIRPS only 22, POWER only 22
+POWER (CHIRPS terms) minus CHIRPS burn cost: median +0.131, range -0.025 to +0.486; paid province-years: both 71, CHIRPS only 10, POWER only 109
+pooled, damaged = worst9 (province-years with loss data 396, damaged 81)
+  CHIRPS, own terms: paid 81, hit 27, damaged not paid 54, paid not damaged 54, chance hit 16.6
+  POWER, own terms: paid 81, hit 31, damaged not paid 50, paid not damaged 50, chance hit 16.6
+  POWER, CHIRPS terms: paid 180, hit 50, damaged not paid 31, paid not damaged 130, chance hit 36.8
+  hits, POWER (own terms) minus CHIRPS: +4, 95% over whole years +1 to +8
+  hits, POWER (CHIRPS terms) minus CHIRPS: +23, 95% over whole years +11 to +37
+pooled, damaged = loss>10% (province-years with loss data 396, damaged 80)
+  CHIRPS, own terms: paid 81, hit 24, damaged not paid 56, paid not damaged 57, chance hit 16.4
+  POWER, own terms: paid 81, hit 27, damaged not paid 53, paid not damaged 54, chance hit 16.4
+  POWER, CHIRPS terms: paid 180, hit 41, damaged not paid 39, paid not damaged 139, chance hit 31.3
+  hits, POWER (own terms) minus CHIRPS: +3, 95% over whole years -1 to +7
+  hits, POWER (CHIRPS terms) minus CHIRPS: +17, 95% over whole years +6 to +30
+
+=== dry run ===
+burn cost by province
+               CHIRPS, own terms  POWER, own terms  POWER, CHIRPS terms
+Loei                       0.205             0.091                0.273
+Sakon Nakhon               0.136             0.159                0.045
+Yasothon                   0.125             0.125                0.125
+Si Sa Ket                  0.125             0.136                0.212
+Surin                      0.114             0.159                0.159
+Buri Ram                   0.125             0.114                0.170
+Maha Sarakham              0.068             0.117                0.068
+Kalasin                    0.093             0.130                0.047
+Khon Kaen                  0.093             0.136                0.035
+POWER (own terms) minus CHIRPS burn cost: median +0.023, range -0.114 to +0.049; paid province-years: both 39, CHIRPS only 21, POWER only 20
+POWER (CHIRPS terms) minus CHIRPS burn cost: median +0.000, range -0.091 to +0.087; paid province-years: both 42, CHIRPS only 18, POWER only 21
+pooled, damaged = worst9 (province-years with loss data 396, damaged 81)
+  CHIRPS, own terms: paid 60, hit 17, damaged not paid 64, paid not damaged 43, chance hit 12.3
+  POWER, own terms: paid 59, hit 17, damaged not paid 64, paid not damaged 42, chance hit 12.1
+  POWER, CHIRPS terms: paid 63, hit 17, damaged not paid 64, paid not damaged 46, chance hit 12.9
+  hits, POWER (own terms) minus CHIRPS: +0, 95% over whole years -7 to +8
+  hits, POWER (CHIRPS terms) minus CHIRPS: +0, 95% over whole years -5 to +5
+pooled, damaged = loss>10% (province-years with loss data 396, damaged 80)
+  CHIRPS, own terms: paid 60, hit 14, damaged not paid 66, paid not damaged 46, chance hit 11.0
+  POWER, own terms: paid 59, hit 16, damaged not paid 64, paid not damaged 43, chance hit 11.8
+  POWER, CHIRPS terms: paid 63, hit 11, damaged not paid 69, paid not damaged 52, chance hit 10.5
+  hits, POWER (own terms) minus CHIRPS: +2, 95% over whole years -4 to +10
+  hits, POWER (CHIRPS terms) minus CHIRPS: -3, 95% over whole years -7 to +1

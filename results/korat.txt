@@ -1,0 +1,58 @@
+province cells 784 mean JulOct mm 767
+
+MAIN (n=44) expected sign: negative
+  I1_total_JulOct    rho -0.18  p 0.1245  adj 0.2792
+  I2_driest30d       rho -0.10  p 0.2551  adj 0.4887
+  I3_dry_run(-)      rho -0.42  p 0.0019  adj 0.0066
+  I4_total_SepOct    rho -0.16  p 0.1561  adj 0.3352
+
+detrended (n=44) expected sign: negative
+  I1_total_JulOct    rho -0.23  p 0.0641  adj 0.1613
+  I2_driest30d       rho -0.12  p 0.2192  adj 0.4363
+  I3_dry_run(-)      rho -0.45  p 0.0008  adj 0.0038
+  I4_total_SepOct    rho -0.26  p 0.0418  adj 0.1132
+
+1981-2010 (n=30) expected sign: negative
+  I1_total_JulOct    rho -0.15  p 0.2159  adj 0.4474
+  I2_driest30d       rho +0.10  p 0.7027  adj 0.9172
+  I3_dry_run(-)      rho -0.36  p 0.0236  adj 0.0726
+  I4_total_SepOct    rho -0.14  p 0.2306  adj 0.4694
+
+2011-2024 (n=14) expected sign: negative
+  I1_total_JulOct    rho -0.49  p 0.0390  adj 0.0968
+  I2_driest30d       rho -0.49  p 0.0391  adj 0.1000
+  I3_dry_run(-)      rho -0.63  p 0.0094  adj 0.0291
+  I4_total_SepOct    rho -0.50  p 0.0370  adj 0.0936
+
+without 2010-11 (n=42) expected sign: negative
+  I1_total_JulOct    rho -0.27  p 0.0410  adj 0.1127
+  I2_driest30d       rho -0.19  p 0.1131  adj 0.2594
+  I3_dry_run(-)      rho -0.43  p 0.0023  adj 0.0079
+  I4_total_SepOct    rho -0.23  p 0.0718  adj 0.1816
+
+exploratory: detrended yield shortfall (n=44) expected sign: negative
+  I1_total_JulOct    rho -0.35  p 0.0095  adj 0.0298
+  I2_driest30d       rho -0.26  p 0.0456  adj 0.1209
+  I3_dry_run(-)      rho -0.11  p 0.2312  adj 0.4604
+  I4_total_SepOct    rho -0.24  p 0.0533  adj 0.1380
+
+worst 9 loss years [1990, 1992, 1993, 2010, 2012, 2013, 2014, 2018, 2019]
+  I1_total_JulOct    pays [1993, 1994, 1997, 1998, 2001, 2004, 2012, 2018, 2019] hit 4/9 (chance 1.8) tie False
+  I2_driest30d       pays [1987, 1991, 1994, 2002, 2004, 2005, 2012, 2018, 2019] hit 3/9 (chance 1.8) tie False
+  I3_dry_run(-)      pays [1994, 2003, 2004, 2005, 2006, 2012, 2015, 2018, 2019] hit 3/9 (chance 1.8) tie False
+  I4_total_SepOct    pays [1981, 1989, 1992, 1994, 1997, 1998, 2004, 2018, 2019] hit 3/9 (chance 1.8) tie False
+
+worst loss years: loss%, rank of each index (1=driest of 44)
+      loss  I1_total_JulOct  I2_driest30d  I3_dry_run(-)  I4_total_SepOct
+2019  42.2                3             2              6                4
+1990  26.9               22            23             33               29
+2012  22.4                7             4              2               11
+1992  19.8               15            28             10                9
+2013  19.1               43            43             10               42
+2018  17.8                5             5              6                5
+2010  16.3               42            44             10               38
+2014  15.3               18            11             10               12
+1993  14.2                9            10             10               16
+2015  13.3               24            38              2               23
+2004  13.1                6             1              1                1
+2021  11.7               39            15             33               43

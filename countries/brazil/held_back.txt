@@ -1,0 +1,6 @@
+# States kept back for a later test (2026-12-26, before any weather was looked at). All crops.
+# Rule: README.md, "States kept back". By agreement only: the figures are in the table in data/.
+# Rio Grande do Norte, Alagoas, Mato Grosso do Sul
+24
+27
+50

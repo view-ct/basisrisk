@@ -1,0 +1,11 @@
+# States kept back for one later test (2026-12-26, before any weather was looked at). All crops. FIPS code, postal code.
+# Rule: README.md, section 7. It reads insured liability and postal codes only, never loss or weather.
+05  # AR
+16  # ID
+17  # IL
+18  # IN
+28  # MS
+30  # MT
+38  # ND
+40  # OK
+46  # SD

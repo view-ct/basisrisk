@@ -1,0 +1,81 @@
+For information. The tool keeps the 80th percentile and risk aversion 2; no other choice is recommended here.
+contract = what the contract scoring 1 pays: the loss above that percentile of the other years, or the whole loss.
+
+A. Made-up data: 1000 records of 44 years; r = how closely the index follows what drives the loss.
+diff = |score - score of the same record at 80th/2| (median and 95th percentile, records with both scores).
+   r    contract  risk  median score  share above 0  median diff  95th diff  left out
+ 0.0        70th     1        -0.651          0.024        0.302      0.637         0
+ 0.0        70th     2        -0.601          0.031        0.246      0.548         0
+ 0.0        70th     3        -0.559          0.041        0.199      0.465         0
+ 0.0        80th     1        -0.367          0.070        0.026      0.063         0
+ 0.0        80th     2        -0.345          0.078        0.000      0.000         0
+ 0.0        80th     3        -0.321          0.091        0.024      0.056         0
+ 0.0        90th     1        -0.168          0.187        0.168      0.354         0
+ 0.0        90th     2        -0.160          0.195        0.179      0.359         0
+ 0.0        90th     3        -0.154          0.199        0.190      0.371         0
+ 0.0  whole loss     1        -4.710          0.000        4.403      7.301         0
+ 0.0  whole loss     2        -4.073          0.000        3.732      6.331         0
+ 0.0  whole loss     3        -3.509          0.000        3.171      5.545         0
+ 0.3        70th     1        -0.347          0.182        0.231      0.524         0
+ 0.3        70th     2        -0.311          0.202        0.194      0.456         0
+ 0.3        70th     3        -0.282          0.222        0.162      0.403         0
+ 0.3        80th     1        -0.106          0.356        0.018      0.054         0
+ 0.3        80th     2        -0.095          0.382        0.000      0.000         0
+ 0.3        80th     3        -0.077          0.389        0.016      0.051         0
+ 0.3        90th     1        +0.043          0.583        0.116      0.293         0
+ 0.3        90th     2        +0.046          0.580        0.117      0.293         0
+ 0.3        90th     3        +0.049          0.576        0.120      0.302         0
+ 0.3  whole loss     1        -3.988          0.000        3.890      6.828         0
+ 0.3  whole loss     2        -3.417          0.001        3.309      5.967         0
+ 0.3  whole loss     3        -2.960          0.001        2.828      5.184         0
+ 0.6        70th     1        +0.127          0.633        0.148      0.386         0
+ 0.6        70th     2        +0.151          0.663        0.120      0.354         0
+ 0.6        70th     3        +0.178          0.685        0.100      0.321         0
+ 0.6        80th     1        +0.283          0.844        0.012      0.043         0
+ 0.6        80th     2        +0.296          0.850        0.000      0.000         0
+ 0.6        80th     3        +0.306          0.857        0.012      0.041         0
+ 0.6        90th     1        +0.337          0.945        0.058      0.200         0
+ 0.6        90th     2        +0.341          0.943        0.052      0.200         0
+ 0.6        90th     3        +0.350          0.943        0.051      0.201         0
+ 0.6  whole loss     1        -2.982          0.000        3.233      6.144         0
+ 0.6  whole loss     2        -2.537          0.002        2.805      5.398         0
+ 0.6  whole loss     3        -2.183          0.011        2.424      4.769         0
+ 0.9        70th     1        +0.715          0.999        0.039      0.174         0
+ 0.9        70th     2        +0.724          0.999        0.034      0.164         0
+ 0.9        70th     3        +0.735          0.999        0.035      0.157         0
+ 0.9        80th     1        +0.754          1.000        0.004      0.018         0
+ 0.9        80th     2        +0.757          1.000        0.000      0.000         0
+ 0.9        80th     3        +0.761          1.000        0.004      0.018         0
+ 0.9        90th     1        +0.707          1.000        0.050      0.109         0
+ 0.9        90th     2        +0.704          1.000        0.050      0.113         0
+ 0.9        90th     3        +0.701          1.000        0.051      0.117         0
+ 0.9  whole loss     1        -1.647          0.012        2.403      5.071         0
+ 0.9  whole loss     2        -1.326          0.031        2.095      4.493         0
+ 0.9  whole loss     3        -1.057          0.071        1.801      4.009         0
+
+B. Khon Kaen as shipped. cover = what a full payment is worth, in % of the crop.
+index             contract  risk    score   cover
+example index         70th     1   -0.639    13.7
+example index         70th     2   -0.605    13.7
+example index         70th     3   -0.574    13.7
+example index         80th     1   -0.373     8.6
+example index         80th     2   -0.356     8.6
+example index         80th     3   -0.341     8.6
+example index         90th     1   -0.231     5.4
+example index         90th     2   -0.222     5.4
+example index         90th     3   -0.214     5.4
+example index   whole loss     1   -9.450    82.4
+example index   whole loss     2   -7.963    82.4
+example index   whole loss     3   -6.763    82.4
+loss itself           70th     1   +0.944    15.0
+loss itself           70th     2   +0.944    15.0
+loss itself           70th     3   +0.944    15.0
+loss itself           80th     1   +0.955     9.4
+loss itself           80th     2   +0.953     9.4
+loss itself           80th     3   +0.952     9.4
+loss itself           90th     1   +0.897     5.9
+loss itself           90th     2   +0.892     5.9
+loss itself           90th     3   +0.887     5.9
+loss itself     whole loss     1   -5.247    89.8
+loss itself     whole loss     2   -4.327    89.8
+loss itself     whole loss     3   -3.578    89.8

@@ -1,0 +1,46 @@
+code,rma_name,cause_group,note
+10,Drought Deviation,drought,1989-1993 only
+11,Drought,drought,
+31,Excess Moisture/Precipitation/Rain,excess_moisture_flood,
+32,Poor Drainage,excess_moisture_flood,until 2000
+51,Flood,excess_moisture_flood,
+12,Heat,heat,often comes with drought
+22,Excess Sun,heat,1990-1993 only
+62,Hot Wind,heat,often comes with drought
+13,Failure of Irrigation Supply,irrigation_failure,may follow a drought
+14,Failure of Irrigation Equipment,irrigation_failure,
+15,Inability to Prepare Land for Irrigation,irrigation_failure,from 2011
+41,Frost,cold,
+42,Freeze,cold,
+43,Cold Winter,cold,
+44,Cold Wet Weather,cold,partly wet; not counted as excess moisture
+45,Insufficient Chilling Hours,cold,
+21,Hail,storm_wind_hail,
+46,Tropical Storm,storm_wind_hail,may include flood; from 2023
+47,Hurricane (HIP-WI only),storm_wind_hail,pays on wind speed
+61,Wind/Excess Wind,storm_wind_hail,
+63,Cyclone,storm_wind_hail,
+64,Tornado,storm_wind_hail,
+92,Hurricane/Tropical Depression,storm_wind_hail,may include flood
+09,Asian Soybean Rust,pest_disease_wildlife,
+71,Insects,pest_disease_wildlife,
+72,Medfly,pest_disease_wildlife,
+81,Plant Disease,pest_disease_wildlife,
+82,Mycotoxin (Aflatoxin),pest_disease_wildlife,
+93,Wildlife,pest_disease_wildlife,
+01,Decline in Price,price,revenue policies; coded from 1998
+02,Market Price Difference - Spring vs Harvest,price,1997-1999 only
+55,GRP/GRIP and later ARPI/SCO/ECO/STAX/MP crops only,area_plan_cause_unknown,pays on a county result; the weather cause is not recorded
+00,No Indemnity or blank,other,
+23,Pit Burn,other,
+85,Federal or State Ordered Destruction,other,
+87,Falling Numbers,other,grain quality
+90,Force Fire,other,
+91,Fire,other,
+94,Erosion,other,
+95,(no name),other,1989 only
+96,Fruit Set Failure,other,
+97,Earthquake,other,
+98,Volcanic Eruption,other,
+99,"Other (Snow, Lightning, etc.)",other,
+XX,All Other Causes,other,from 2011; RMA does not say which causes

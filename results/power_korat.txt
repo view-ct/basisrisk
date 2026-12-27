@@ -1,0 +1,43 @@
+Korat 1981-2024, CHIRPS v3 and NASA POWER (MERRA-2)
+Jul-Oct total mm: CHIRPS 767  POWER 784  ratio 1.023
+Pearson r: 5-day values 0.90, Jul-Oct totals 0.95 (sanity rule > 0.5: met)
+5-day periods under 10 mm per season: CHIRPS 4.30  POWER 3.93
+
+index               Spearman between datasets   rho with loss: CHIRPS  POWER   (in-sample, no p-value)
+  I1_total_JulOct      0.95                          -0.18  -0.09
+  I2_driest30d         0.84                          -0.10  -0.15
+  I3_dry_run(-)        0.71                          -0.42  -0.26
+  I4_total_SepOct      0.96                          -0.16  -0.11
+  I5_dry_run_Oct(-)    0.72                          -0.53  -0.30
+
+total rain, damaged = worst9
+dataset     terms  trigger     exit  burn_cost  premium  paid  damaged  hit  damaged_not_paid  paid_not_damaged  chance_hit
+ CHIRPS       own -657.627 -596.098      0.141    0.207     9        9    4                 5                 5       1.841
+ CHIRPS reference -657.627 -596.098      0.141    0.207     9        9    4                 5                 5       1.841
+  POWER       own -681.210 -588.985      0.115    0.172     9        9    3                 6                 6       1.841
+  POWER reference -657.627 -596.098      0.101    0.157     7        9    2                 7                 5       1.432
+
+total rain, damaged = loss>10%
+dataset     terms  trigger     exit  burn_cost  premium  paid  damaged  hit  damaged_not_paid  paid_not_damaged  chance_hit
+ CHIRPS       own -657.627 -596.098      0.141    0.207     9       17    6                11                 3       3.477
+ CHIRPS reference -657.627 -596.098      0.141    0.207     9       17    6                11                 3       3.477
+  POWER       own -681.210 -588.985      0.115    0.172     9       17    5                12                 4       3.477
+  POWER reference -657.627 -596.098      0.101    0.157     7       17    4                13                 3       2.705
+  years paid by both 7, CHIRPS only 2, POWER only 2  (POWER with own terms)
+  years paid by both 6, CHIRPS only 3, POWER only 1  (POWER with CHIRPS terms)
+
+dry run, damaged = worst9
+dataset     terms  trigger  exit  burn_cost  premium  paid  damaged  hit  damaged_not_paid  paid_not_damaged  chance_hit
+ CHIRPS       own      2.4   4.0      0.148    0.212     9        9    3                 6                 6       1.841
+ CHIRPS reference      2.4   4.0      0.148    0.212     9        9    3                 6                 6       1.841
+  POWER       own      3.0   4.0      0.114    0.177     5        9    1                 8                 4       1.023
+  POWER reference      2.4   4.0      0.165    0.230    11        9    2                 7                 9       2.250
+
+dry run, damaged = loss>10%
+dataset     terms  trigger  exit  burn_cost  premium  paid  damaged  hit  damaged_not_paid  paid_not_damaged  chance_hit
+ CHIRPS       own      2.4   4.0      0.148    0.212     9       17    7                10                 2       3.477
+ CHIRPS reference      2.4   4.0      0.148    0.212     9       17    7                10                 2       3.477
+  POWER       own      3.0   4.0      0.114    0.177     5       17    4                13                 1       1.932
+  POWER reference      2.4   4.0      0.165    0.230    11       17    5                12                 6       4.250
+  years paid by both 4, CHIRPS only 5, POWER only 1  (POWER with own terms)
+  years paid by both 6, CHIRPS only 3, POWER only 5  (POWER with CHIRPS terms)

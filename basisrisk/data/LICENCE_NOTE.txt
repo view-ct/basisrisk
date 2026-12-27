@@ -1,0 +1,3 @@
+training_loss.csv
+Source: rice area and production by province, Office of Agricultural Economics, Thailand, https://catalog.oae.go.th/dataset/wet_rice_product (CC BY-NC, non-commercial use only).
+Loss = 1 - harvested/planted, all causes. Non-commercial use only.

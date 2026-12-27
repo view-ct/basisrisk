@@ -1,0 +1,32 @@
+Training provinces only; exploratory. 1 further index tried.
+42 years, 1982-2024 without 1994. G = mean SMN of weeks 36-43. Low G is bad.
+
+Test, nine provinces without Korat, one-sided (less green = more loss)
+  mean rho -0.1278  permutation p 0.0630  circular p 0.0476
+  does not pass on the training provinces (needs permutation p < 0.01 and circular p < 0.05)
+
+Without verdict
+  mean rho after a straight line over the years is taken from G and loss: -0.2405
+  rho by province:
+    Loei               -0.226
+    Sakon Nakhon       -0.301
+    Yasothon           -0.043
+    Si Sa Ket          -0.148
+    Surin              -0.186
+    Buri Ram           +0.103
+    Maha Sarakham      +0.037
+    Kalasin            -0.371
+    Khon Kaen          -0.015
+  Korat on its own: rho +0.050
+  mean rank correlation between G and I2, nine provinces: -0.0850
+
+Contracts, nine provinces, leave-one-year-out, trigger 80th, exit 95th percentile; damaged = 9 worst of the 42 years
+contract                              paid  hits  chance  money share  premium
+R: I2 (driest 30 days) with CHIRPS      81    34    17.4       0.4610   0.1989
+V: greenness (-G)                       81    22    17.4       0.3107   0.1860
+M: half R plus half V                  153    52    32.8       0.3889   0.1726
+Hits of M are not compared: it pays small sums in more years.
+Differences (95% interval from 10,000 resamples of whole years, seed 1, payments kept)
+  V - R hits: -12 (-39 to +13)
+  V - R money share: -0.1503 (-0.3545 to +0.0543)
+  M - R money share: -0.0721 (-0.1885 to +0.0254)

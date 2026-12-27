@@ -1,0 +1,31 @@
+country,pairs,copied_years,usable_pairs,first_usable,last_usable,usable_years,longest_series,series_25_years,harvested_above_planted_pct,no_loss_pct,loss_median,loss_p95
+Sudan,3369,16,3083,1990,2023,33,32,62,0.2,12.3,16.0,55.4
+Zambia,9612,0,9612,2002,2017,16,16,0,0.9,38.5,2.8,65.9
+Angola,2733,0,2733,2001,2017,15,14,0,5.3,15.8,3.3,45.8
+Lesotho,251,0,251,2019,2023,5,4,0,0.4,40.6,4.1,69.2
+Kenya,11,0,11,1973,2021,7,1,0,0.0,0.0,100.0,100.0
+Ghana,67,1,2,2008,2008,1,1,0,50.0,0.0,-231.7,-6.2
+Afghanistan,0,,,,,,,,,,,
+Burkina Faso,0,,,,,,,,,,,
+Burundi,0,,,,,,,,,,,
+"Congo, The Democratic Republic of the",0,,,,,,,,,,,
+Central African Republic,0,,,,,,,,,,,
+Cameroon,0,,,,,,,,,,,
+Guinea,0,,,,,,,,,,,
+Liberia,0,,,,,,,,,,,
+Madagascar,0,,,,,,,,,,,
+Mali,0,,,,,,,,,,,
+Mauritania,0,,,,,,,,,,,
+Malawi,0,,,,,,,,,,,
+Mozambique,0,,,,,,,,,,,
+Nigeria,0,,,,,,,,,,,
+Rwanda,0,,,,,,,,,,,
+South Sudan,0,,,,,,,,,,,
+Sierra Leone,0,,,,,,,,,,,
+Senegal,0,,,,,,,,,,,
+Chad,0,,,,,,,,,,,
+Togo,0,,,,,,,,,,,
+"Tanzania, United Republic of",0,,,,,,,,,,,
+Uganda,0,,,,,,,,,,,
+Yemen,0,,,,,,,,,,,
+South Africa,0,,,,,,,,,,,

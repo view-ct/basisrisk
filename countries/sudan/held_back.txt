@@ -1,0 +1,5 @@
+# Regions kept back for a later test (2026-12-26, before any weather was looked at). All crops.
+# Rule: README.md, "Proposal". By agreement only: the figures are in the table beside this file.
+SD-DAR
+SD-KOR
+SD-WHITE-NILE

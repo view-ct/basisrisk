@@ -1,0 +1,7 @@
+cell centres per province {'Loei': 4, 'Sakon Nakhon': 2, 'Yasothon': 2, 'Si Sa Ket': 2, 'Surin': 2, 'Buri Ram': 3, 'Maha Sarakham': 3, 'Kalasin': 1, 'Khon Kaen': 2}
+mean rho, second method      {'I1': -0.11, 'I2': -0.219, 'I3': -0.146, 'I4': -0.08, 'I5': -0.164}
+permutation, 2000 draws: adjusted p {'I1': 0.2824, 'I2': 0.01, 'I3': 0.1289, 'I4': 0.4228, 'I5': 0.085}
+circular shifts (keeps year-to-year structure, smallest possible p 0.023): adjusted p {'I1': 0.318, 'I2': 0.023, 'I3': 0.159, 'I4': 0.409, 'I5': 0.159}
+I2 mean rho: leave one province out -0.244 to -0.189; leave one year out -0.253 to -0.187
+year-on-year changes, mean rho {'I1': -0.044, 'I2': -0.164, 'I3': -0.147, 'I4': -0.033, 'I5': -0.155}
+mean rank correlation of loss between provinces 0.27

@@ -1,0 +1,58 @@
+Missing days: a trial with made-up losses on station rain (plan P67). No loss record of any place is read.
+Complete seasons of July to October, 1981 to 2024: 44 (Loei 8, Sakon Nakhon 8, Khon Kaen 6, Mukdahan 8, Nakhon Ratchasima 7, Surin 7).
+Made-up records: 1000 used, 0 left out because a score could not be worked out.
+d = score with missing days minus score of the complete record of 30 seasons; 15 of the 30 seasons lose days.
+
+index        N  way       treatment   median d  median |d|  share |d|>0.25
+total        1  scattered zero          -0.000       0.004           0.000
+total        1  scattered mean          -0.001       0.006           0.000
+total        1  block     zero          -0.000       0.004           0.001
+total        1  block     mean          -0.001       0.007           0.001
+total        1  wettest   zero          -0.039       0.066           0.051
+total        1  wettest   mean          -0.033       0.061           0.039
+total        2  scattered zero          -0.001       0.007           0.000
+total        2  scattered mean          -0.001       0.009           0.000
+total        2  block     zero          -0.001       0.008           0.004
+total        2  block     mean          -0.001       0.010           0.001
+total        2  wettest   zero          -0.107       0.128           0.224
+total        2  wettest   mean          -0.093       0.113           0.186
+total        5  scattered zero          -0.005       0.018           0.005
+total        5  scattered mean          -0.003       0.014           0.005
+total        5  block     zero          -0.005       0.015           0.015
+total        5  block     mean          -0.003       0.015           0.005
+total        5  wettest   zero          -0.387       0.387           0.674
+total        5  wettest   mean          -0.342       0.345           0.627
+total       10  scattered zero          -0.020       0.037           0.024
+total       10  scattered mean          -0.006       0.021           0.007
+total       10  block     zero          -0.027       0.047           0.074
+total       10  block     mean          -0.011       0.030           0.037
+total       10  wettest   zero          -0.579       0.579           0.871
+total       10  wettest   mean          -0.544       0.544           0.842
+total        -  -         left out       0.017       0.101           0.160
+driest30     1  scattered zero           0.000       0.000           0.000
+driest30     1  scattered mean           0.000       0.003           0.000
+driest30     1  block     zero           0.000       0.000           0.000
+driest30     1  block     mean           0.000       0.003           0.000
+driest30     1  wettest   zero           0.000       0.000           0.000
+driest30     1  wettest   mean           0.000       0.000           0.000
+driest30     2  scattered zero           0.000       0.000           0.000
+driest30     2  scattered mean           0.000       0.005           0.000
+driest30     2  block     zero           0.000       0.000           0.000
+driest30     2  block     mean           0.000       0.003           0.001
+driest30     2  wettest   zero           0.000       0.000           0.012
+driest30     2  wettest   mean           0.000       0.000           0.008
+driest30     5  scattered zero           0.000       0.000           0.001
+driest30     5  scattered mean           0.000       0.012           0.001
+driest30     5  block     zero           0.000       0.000           0.000
+driest30     5  block     mean           0.000       0.005           0.008
+driest30     5  wettest   zero          -0.003       0.004           0.032
+driest30     5  wettest   mean           0.000       0.001           0.016
+driest30    10  scattered zero           0.000       0.001           0.000
+driest30    10  scattered mean          -0.000       0.021           0.006
+driest30    10  block     zero          -0.000       0.003           0.009
+driest30    10  block     mean           0.000       0.007           0.020
+driest30    10  wettest   zero          -0.047       0.047           0.084
+driest30    10  wettest   mean          -0.021       0.021           0.041
+driest30     -  -         left out       0.017       0.084           0.116
+
+By the rule fixed before, the largest N that may be offered with treatment mean is 1.

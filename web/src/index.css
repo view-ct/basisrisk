@@ -1,0 +1,22 @@
+/* only src/ is searched for class names, otherwise the built page in dist/ is searched too */
+@import "tailwindcss" source("./");
+@source not "./bench"; /* the test page has a file of its own */
+@source not "./field";
+@import "tw-animate-css";
+@custom-variant dark (&:is(.dark *));
+:root{--radius:.625rem;--background:oklch(1 0 0/.62);--foreground:oklch(.145 0 0);--card:oklch(1 0 0/.56);--card-foreground:oklch(.145 0 0);--popover:oklch(1 0 0);--popover-foreground:oklch(.145 0 0);--primary:oklch(.205 0 0);--primary-foreground:oklch(.985 0 0);--secondary:oklch(1 0 0/.7);--secondary-foreground:oklch(.205 0 0);--muted:oklch(1 0 0/.34);--muted-foreground:oklch(.34 0 0);--accent:oklch(1 0 0/.8);--accent-foreground:oklch(.205 0 0);--destructive:oklch(.577 .245 27.325);--border:oklch(1 0 0/.6);--input:oklch(.922 0 0);--ring:oklch(.708 0 0);--chart-1:oklch(.646 .222 41.116);--chart-2:oklch(.55 .12 245);--chart-3:oklch(.5 0 0/.45)}
+@theme inline{--font-sans:"Anuphan Variable",system-ui,sans-serif;--radius-sm:calc(var(--radius) - 4px);--radius-md:calc(var(--radius) - 2px);--radius-lg:var(--radius);--radius-xl:calc(var(--radius) + 4px);--color-background:var(--background);--color-foreground:var(--foreground);--color-card:var(--card);--color-card-foreground:var(--card-foreground);--color-popover:var(--popover);--color-popover-foreground:var(--popover-foreground);--color-primary:var(--primary);--color-primary-foreground:var(--primary-foreground);--color-secondary:var(--secondary);--color-secondary-foreground:var(--secondary-foreground);--color-muted:var(--muted);--color-muted-foreground:var(--muted-foreground);--color-accent:var(--accent);--color-accent-foreground:var(--accent-foreground);--color-destructive:var(--destructive);--color-border:var(--border);--color-input:var(--input);--color-ring:var(--ring);--color-chart-1:var(--chart-1);--color-chart-2:var(--chart-2);--color-chart-3:var(--chart-3)}
+@layer base{*{@apply border-border outline-ring/50}body{@apply bg-[#ccdde9] text-foreground overflow-hidden font-sans}}
+/* Anuphan, only the two subsets the texts use (the package's index.css adds Vietnamese and Latin Extended) */
+@font-face{font-family:"Anuphan Variable";font-display:swap;font-weight:100 700;src:url("@fontsource-variable/anuphan/files/anuphan-thai-wght-normal.woff2") format("woff2-variations");unicode-range:U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:"Anuphan Variable";font-display:swap;font-weight:100 700;src:url("@fontsource-variable/anuphan/files/anuphan-latin-wght-normal.woff2") format("woff2-variations");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* glass surfaces */
+@layer base{
+  .drift{animation:drift 24s ease-in-out infinite alternate}.shower{background:repeating-linear-gradient(101deg,transparent 0 21px,rgb(255 255 255/.22) 21px 22px,transparent 22px 47px);mask-image:repeating-linear-gradient(0deg,#000 0 46px,transparent 46px 120px);animation:shower .9s linear infinite}
+  @media (prefers-reduced-motion:reduce){.drift,.shower{animation:none}}
+  [data-slot=card],[data-slot=dialog-content],.glass{backdrop-filter:blur(18px) saturate(1.7);box-shadow:0 10px 34px rgb(15 35 60/.2),inset 0 1px 0 rgb(255 255 255/.75)}
+}
+@layer utilities{[data-slot=dialog-content]{background:oklch(1 0 0/.75)}}
+
+@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.12) translate(-1.6%,1%)}}
+@keyframes shower{from{transform:translate3d(23px,-120px,0)}to{transform:translate3d(0,0,0)}}

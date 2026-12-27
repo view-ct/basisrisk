@@ -1,0 +1,4 @@
+raw/
+data/brazil_loss_seasons.csv
+*.part
+__pycache__/

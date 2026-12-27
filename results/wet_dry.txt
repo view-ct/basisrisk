@@ -1,0 +1,33 @@
+CHIRPS, July-October, 1981-2024. DRY = 9 lowest driest-30-day totals; WET = 9 highest 30-day totals, per province.
+
+Pooled over the nine training provinces (loss = 1 - harvested/planted, percent)
+group           n mean loss median loss worst-9 yr  expected
+dry only       62      9.46        8.03         26      12.7
+wet only       62      7.49        6.28         18      12.7
+both           19     10.19        7.97          6       3.9
+neither       253      5.29        4.09         31      51.8
+
+T = mean over provinces of (mean loss rank, wet only - neither) = +6.185 (pandas check +6.185)
+one-sided p, 20000 whole-year permutations = 0.0024; 43 circular shifts p = 0.0227; result: PASS: very wet years also lose more
+wet only minus neither by province: {'Loei': 3.4, 'Sakon Nakhon': 5.3, 'Yasothon': 5.4, 'Si Sa Ket': 8.3, 'Surin': 7.3, 'Buri Ram': 8.8, 'Maha Sarakham': 1.6, 'Kalasin': 12.1, 'Khon Kaen': 3.5}
+
+Descriptive: mean loss rank (1 = smallest, 22.5 = average) by fifth of July-October total, driest to wettest
+  23.8  23.2  20.9  19.5  24.9
+
+Descriptive: mean Spearman with loss over the nine provinces
+  I2_driest30d, all years: -0.197 (negative in 9/9)
+  I2_driest30d, without WET years: -0.219 (negative in 8/9)
+  I5_dry_run_Oct(-), all years: -0.208 (negative in 9/9)
+  I5_dry_run_Oct(-), without WET years: -0.194 (negative in 7/9)
+
+Korat (listed apart, not pooled): 9 worst loss years
+  2019  loss  42.2  dry only
+  1990  loss  26.9  neither
+  2012  loss  22.4  dry only
+  1992  loss  19.8  neither
+  2013  loss  19.1  wet only
+  2018  loss  17.8  dry only
+  2010  loss  16.3  neither
+  2014  loss  15.3  neither
+  1993  loss  14.2  neither
+  groups of 1990, 2010, 2013: {1990: 'neither', 2010: 'neither', 2013: 'wet only'}

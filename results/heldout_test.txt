@@ -1,0 +1,30 @@
+HELD-OUT: six units, CHIRPS, 1981-2024.
+rho by unit
+                  I2_driest30d  I5_dry_run_Oct(-)
+Chaiyaphum              -0.344             -0.164
+Nakhon Phanom           -0.107             -0.136
+Roi Et                  -0.135             -0.267
+Nong Khai               -0.239             -0.071
+Udon Thani              -0.179             -0.068
+Ubon Ratchathani        -0.134             -0.027
+I2_driest30d         mean rho -0.190  permutation p 0.0153 adj 0.0246  circular p 0.0455 adj 0.0682
+I5_dry_run_Oct(-)    mean rho -0.122  permutation p 0.0725 adj 0.1313  circular p 0.1136 adj 0.1818
+
+Wet-year test: mean loss rank, wet only minus neither
+  Chaiyaphum        +7.842
+  Nakhon Phanom     +0.667
+  Roi Et            +7.540
+  Nong Khai         -0.464
+  Udon Thani        +12.362
+  Ubon Ratchathani  +0.500
+T = +4.741  permutation p 0.0341  circular p 0.0455
+group      unit-years mean loss median loss
+dry only           39      8.96        6.46
+wet only           39      9.04        6.94
+both               15      7.05        6.75
+neither           171      7.21        5.45
+
+Frozen verdicts (notes/05_freeze.md sections 3 and 4)
+I2: weakly supported
+I5: not confirmed
+wet years: not confirmed

@@ -1,0 +1,123 @@
+Descriptive. 2 indices x 7 cases + 1 dry-and-wet case, 2 damage definitions; single differences must not be picked out.
+REHEARSAL: nine training provinces. Leave-one-year-out terms (and scale factors); trigger 80th, exit 95th percentile; premium = mean + 0.2 sd.
+Case A: CHIRPS own terms.
+Case B: POWER own terms.
+Case C: POWER with CHIRPS terms.
+Case D: POWER scaled, CHIRPS terms.
+Case E: ERA5-Land own terms.
+Case F: ERA5-Land with CHIRPS terms.
+Case G: ERA5-Land scaled, CHIRPS terms.
+Case H: CHIRPS dry-and-wet cover (I2 dry half + wet half, 90th/97.5th percentiles), compared with A of I2.
+
+== Pooled counts and shares, damaged = 9 worst known loss years ==
+index case  known_years  paid  damaged9  hit9  damaged_not_paid9  paid_not_damaged9 chance9 money_share9 paid_damaged_share9
+   I1    A          396    85        81    29                 52                 56    17.4        0.420               0.341
+   I1    B          396    83        81    31                 50                 52    17.0        0.469               0.373
+   I1    C          396   180        81    49                 32                131    36.8        0.299               0.272
+   I1    D          396    90        81    31                 50                 59    18.4        0.423               0.344
+   I1    E          396    84        81    23                 58                 61    17.2        0.312               0.274
+   I1    F          396   152        81    41                 40                111    31.1        0.306               0.270
+   I1    G          396    84        81    25                 56                 59    17.2        0.354               0.298
+   I2    A          396    83        81    33                 48                 50    17.0        0.420               0.398
+   I2    B          396    82        81    33                 48                 49    16.8        0.425               0.402
+   I2    C          396    97        81    33                 48                 64    19.8        0.394               0.340
+   I2    D          396    84        81    31                 50                 53    17.2        0.417               0.369
+   I2    E          396    88        81    28                 53                 60    18.0        0.396               0.318
+   I2    F          396    67        81    22                 59                 45    13.7        0.431               0.328
+   I2    G          396    53        81    22                 59                 31    10.8        0.445               0.415
+   I2    H          396    83        81    31                 50                 52    17.0        0.443               0.373
+
+== Pooled counts and shares, damaged = loss above 10% ==
+index case  known_years  paid  damaged10  hit10  damaged_not_paid10  paid_not_damaged10 chance10 money_share10 paid_damaged_share10
+   I1    A          396    85         80     26                  54                  59     17.3         0.361                0.306
+   I1    B          396    83         80     27                  53                  56     16.9         0.407                0.325
+   I1    C          396   180         80     40                  40                 140     31.5         0.239                0.222
+   I1    D          396    90         80     27                  53                  63     17.0         0.360                0.300
+   I1    E          396    84         80     20                  60                  64     17.0         0.274                0.238
+   I1    F          396   152         80     37                  43                 115     29.0         0.265                0.243
+   I1    G          396    84         80     22                  58                  62     16.6         0.312                0.262
+   I2    A          396    83         80     29                  51                  54     16.9         0.329                0.349
+   I2    B          396    82         80     29                  51                  53     16.5         0.357                0.354
+   I2    C          396    97         80     30                  50                  67     17.7         0.305                0.309
+   I2    D          396    84         80     27                  53                  57     15.5         0.319                0.321
+   I2    E          396    88         80     26                  54                  62     18.0         0.338                0.295
+   I2    F          396    67         80     18                  62                  49     12.2         0.343                0.269
+   I2    G          396    53         80     18                  62                  35     10.1         0.341                0.340
+   I2    H          396    83         80     26                  54                  57     16.7         0.391                0.313
+
+== Mean premium over units ==
+I1 A: 0.1932
+I1 B: 0.1873
+I1 C: 0.3922
+I1 D: 0.2080
+I1 E: 0.1966
+I1 F: 0.3106
+I1 G: 0.1681
+I2 A: 0.1948
+I2 B: 0.1935
+I2 C: 0.2180
+I2 D: 0.1892
+I2 E: 0.1906
+I2 F: 0.1335
+I2 G: 0.1103
+I2 H: 0.1951
+
+== Premium difference from A over units (median, minimum, maximum) ==
+I1 B-A: median +0.002, range -0.053 to +0.018
+I1 C-A: median +0.146, range -0.030 to +0.501
+I1 D-A: median +0.013, range -0.050 to +0.069
+I1 E-A: median +0.004, range -0.020 to +0.028
+I1 F-A: median +0.085, range -0.075 to +0.302
+I1 G-A: median -0.010, range -0.092 to +0.015
+I2 B-A: median +0.010, range -0.047 to +0.024
+I2 C-A: median +0.044, range -0.102 to +0.134
+I2 D-A: median +0.028, range -0.129 to +0.094
+I2 E-A: median -0.004, range -0.037 to +0.049
+I2 F-A: median -0.060, range -0.138 to +0.057
+I2 G-A: median -0.080, range -0.152 to -0.027
+I2 H-A: median +0.003, range -0.044 to +0.049
+
+== Unit-years with known loss paid by both, only A, only the other case ==
+I1 B: both 62, only A 23, only B 21
+I1 C: both 76, only A 9, only C 104
+I1 D: both 62, only A 23, only D 28
+I1 E: both 43, only A 42, only E 41
+I1 F: both 63, only A 22, only F 89
+I1 G: both 43, only A 42, only G 41
+I2 B: both 65, only A 18, only B 17
+I2 C: both 67, only A 16, only C 30
+I2 D: both 62, only A 21, only D 22
+I2 E: both 60, only A 23, only E 28
+I2 F: both 48, only A 35, only F 19
+I2 G: both 42, only A 41, only G 11
+I2 H: both 53, only A 30, only H 30
+
+== Difference from A in hits and in pooled money share, 95% interval from 10,000 bootstrap draws of whole years (payouts fixed) ==
+damaged = 9 worst known loss years
+  I1 B-A: hits +2 (-2 to +6); money share +0.049 (-0.094 to +0.184)
+  I1 C-A: hits +20 (+9 to +33); money share -0.121 (-0.238 to +0.010)
+  I1 D-A: hits +2 (-3 to +7); money share +0.004 (-0.134 to +0.134)
+  I1 E-A: hits -6 (-18 to +4); money share -0.108 (-0.264 to +0.034)
+  I1 F-A: hits +12 (+3 to +22); money share -0.114 (-0.246 to +0.030)
+  I1 G-A: hits -4 (-16 to +6); money share -0.066 (-0.226 to +0.070)
+  I2 B-A: hits +0 (-5 to +5); money share +0.004 (-0.072 to +0.058)
+  I2 C-A: hits +0 (-7 to +8); money share -0.026 (-0.110 to +0.033)
+  I2 D-A: hits -2 (-8 to +5); money share -0.003 (-0.085 to +0.063)
+  I2 E-A: hits -5 (-12 to +1); money share -0.024 (-0.115 to +0.046)
+  I2 F-A: hits -11 (-22 to -3); money share +0.011 (-0.084 to +0.125)
+  I2 G-A: hits -11 (-22 to -3); money share +0.024 (-0.078 to +0.203)
+  I2 H-A: hits -2 (-17 to +12); money share +0.022 (-0.078 to +0.146)
+damaged = loss above 10%
+  I1 B-A: hits +1 (-3 to +5); money share +0.046 (-0.090 to +0.164)
+  I1 C-A: hits +14 (+4 to +25); money share -0.122 (-0.243 to -0.006)
+  I1 D-A: hits +1 (-4 to +6); money share -0.001 (-0.133 to +0.112)
+  I1 E-A: hits -6 (-18 to +4); money share -0.087 (-0.252 to +0.056)
+  I1 F-A: hits +11 (+3 to +21); money share -0.096 (-0.228 to +0.034)
+  I1 G-A: hits -4 (-15 to +6); money share -0.049 (-0.211 to +0.087)
+  I2 B-A: hits +0 (-6 to +6); money share +0.028 (-0.059 to +0.101)
+  I2 C-A: hits +1 (-6 to +9); money share -0.024 (-0.112 to +0.040)
+  I2 D-A: hits -2 (-9 to +6); money share -0.011 (-0.094 to +0.055)
+  I2 E-A: hits -3 (-10 to +3); money share +0.009 (-0.088 to +0.095)
+  I2 F-A: hits -11 (-22 to -2); money share +0.014 (-0.074 to +0.109)
+  I2 G-A: hits -11 (-22 to -2); money share +0.011 (-0.082 to +0.133)
+  I2 H-A: hits -3 (-18 to +11); money share +0.061 (-0.056 to +0.203)

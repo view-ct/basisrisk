@@ -1,0 +1,22 @@
+REHEARSAL, not a result: nine training provinces as one region, country files, 1981-2024.
+REHEARSAL, not a result: Test, training: CHIRPS, driest 30 days (I2), one-sided (drier = more loss).
+REHEARSAL, not a result:   Loei                       rho -0.240
+REHEARSAL, not a result:   Sakon Nakhon               rho -0.154
+REHEARSAL, not a result:   Yasothon                   rho -0.228
+REHEARSAL, not a result:   Si Sa Ket                  rho -0.124
+REHEARSAL, not a result:   Surin                      rho -0.022
+REHEARSAL, not a result:   Buri Ram                   rho -0.190
+REHEARSAL, not a result:   Maha Sarakham              rho -0.410
+REHEARSAL, not a result:   Kalasin                    rho -0.095
+REHEARSAL, not a result:   Khon Kaen                  rho -0.306
+REHEARSAL, not a result:   mean rho -0.1967  permutation p 0.0077  circular p 0.0455
+REHEARSAL, not a result:   verdict: confirmed
+REHEARSAL, not a result: 
+REHEARSAL, not a result: Descriptive: contracts with own terms, leave-one-year-out, trigger 80th, exit 95th percentile,
+REHEARSAL, not a result: premium = mean + 0.2 sd. Sums over units; money share and premium are plain means over units
+REHEARSAL, not a result: (money share over units that have a payment). No pass rule.
+REHEARSAL, not a result: Descriptive  region     index  data    paid  damaged  hits  chance  money share  premium
+REHEARSAL, not a result: Descriptive  training   I1     CHIRPS    85       81    29    17.4        0.417   0.1932
+REHEARSAL, not a result: Descriptive  training   I1     POWER     83       81    31    17.0        0.479   0.1873
+REHEARSAL, not a result: Descriptive  training   I2     CHIRPS    83       81    33    17.0        0.422   0.1948
+REHEARSAL, not a result: Descriptive  training   I2     POWER     82       81    33    16.8        0.420   0.1935

@@ -1,0 +1,21 @@
+Korat 1981-2024, in-sample. Share of sum insured. One dataset only (CHIRPS v3): no dataset comparison yet.
+
+I1_total_JulOct: trigger -657.6  exit -596.1  years paid 9  years paid in full 3
+  burn cost 0.141  fitted 0.158
+  premium (burn + 0.2 sd) 0.207  (fitted + 0.2 sd) 0.224
+  bootstrap 95%, terms fixed 0.051-0.248
+  bootstrap 95%, terms re-estimated 0.079-0.181
+  worst9: {'paid': 9, 'damaged': 9, 'hit': 4, 'damaged_not_paid': 5, 'paid_not_damaged': 5, 'chance_hit': 1.8409090909090908}
+  worst9, terms from the other 43 years: {'paid': 9, 'damaged': 9, 'hit': 4, 'damaged_not_paid': 5, 'paid_not_damaged': 5, 'chance_hit': 1.8409090909090908}
+  loss>10%: {'paid': 9, 'damaged': 17, 'hit': 6, 'damaged_not_paid': 11, 'paid_not_damaged': 3, 'chance_hit': 3.477272727272727}
+  loss>10%, terms from the other 43 years: {'paid': 9, 'damaged': 17, 'hit': 6, 'damaged_not_paid': 11, 'paid_not_damaged': 3, 'chance_hit': 3.477272727272727}
+
+I3_dry_run: trigger 2.4  exit 4.0  years paid 9  years paid in full 5
+  burn cost 0.148  fitted 0.140
+  premium (burn + 0.2 sd) 0.212  (fitted + 0.2 sd) 0.204
+  bootstrap 95%, terms fixed 0.063-0.253
+  bootstrap 95%, terms re-estimated 0.068-0.205
+  worst9: {'paid': 9, 'damaged': 9, 'hit': 3, 'damaged_not_paid': 6, 'paid_not_damaged': 6, 'chance_hit': 1.8409090909090908}
+  worst9, terms from the other 43 years: {'paid': 9, 'damaged': 9, 'hit': 3, 'damaged_not_paid': 6, 'paid_not_damaged': 6, 'chance_hit': 1.8409090909090908}
+  loss>10%: {'paid': 9, 'damaged': 17, 'hit': 7, 'damaged_not_paid': 10, 'paid_not_damaged': 2, 'chance_hit': 3.477272727272727}
+  loss>10%, terms from the other 43 years: {'paid': 9, 'damaged': 17, 'hit': 7, 'damaged_not_paid': 10, 'paid_not_damaged': 2, 'chance_hit': 3.477272727272727}

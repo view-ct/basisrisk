@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.part
+data_raw/chirps_v3_pentad/*.npz
+.pytest_cache/
+data_raw/chirps_v3_wide/_parts/
+data_raw/era5_land/
+.cdsapirc
+*.egg-info/
+build/
+web/node_modules/

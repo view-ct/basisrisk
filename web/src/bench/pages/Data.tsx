@@ -1,0 +1,74 @@
+// The page Data: every record the project uses, with its source, years and terms. The facts are those of README.md, REPORT.md and countries/; src/bench/pages.test.ts compares them
+import page from '../../../../results/web_bench_page.json'
+import {More} from '../ui'
+import {Mixed, Out, Page, Section, type Props} from './parts'
+type Entry = {id: string, name: string, what: string, years: string, from: string, link: string, terms: string, care?: string}
+type Group = {title: string, intro: string, entries: Entry[]}
+/** How many regions of a country can be chosen on the test page. */
+export const regions = (country: string) => new Set((page.countries as {country: string, region: string}[]).filter(c => c.country === country).map(c => c.region)).size
+const URL = {brazil: 'https://sidra.ibge.gov.br/tabela/1612', sudan: 'https://github.com/HarvestStat/HarvestStat-Africa', thailand: 'https://catalog.oae.go.th/dataset/wet_rice_product', chirps: 'https://doi.org/10.15780/G2JQ0P', power: 'https://power.larc.nasa.gov/', era5: 'https://doi.org/10.24381/cds.e2161bac', star: 'https://www.star.nesdis.noaa.gov/smcd/emb/vci/VH/index.php', ghcn: 'https://www.ncei.noaa.gov/pub/data/ghcn/daily/'}
+/** Sources that are cited in the same words in both languages. */
+const BY = {chirps: 'Climate Hazards Center, UC Santa Barbara', power: 'The data was obtained from the National Aeronautics and Space Administration (NASA) Langley Research Center (LaRC) Prediction of Worldwide Energy Resource (POWER) Project funded through the NASA Earth Science/Applied Science Program.', era5: 'Muñoz Sabater, J. (2019), ERA5-Land hourly data from 1950 to present, Copernicus Climate Change Service Climate Data Store. Contains modified Copernicus Climate Change Service information.', star: 'NOAA Center for Satellite Applications and Research (STAR)', ghcn: 'Global Historical Climatology Network - Daily (GHCN-Daily), NOAA National Centers for Environmental Information'}
+/** The works the method follows. What each is used for, and how much of it was read, stands in notes/15_method_sources.md. */
+export const PAPERS = [
+  {id: 'rib', by: 'Kenduiywo, Carter, Ghosh, Hijmans (2021)', title: 'Evaluating the quality of remote sensing products for agricultural index insurance', in: 'PLOS ONE', link: 'https://doi.org/10.1371/journal.pone.0258215'},
+  {id: 'kapphan', by: 'Kapphan (2011)', title: 'Weather insurance design with optimal hedging effectiveness', in: 'MPRA Paper 35861', link: 'https://mpra.ub.uni-muenchen.de/35861/'},
+  {id: 'morsink', by: 'Morsink, Clarke, Mapfumo (2016)', title: 'How to Measure Whether Index Insurance Provides Reliable Protection', in: 'World Bank Policy Research Working Paper 7744', link: 'https://doi.org/10.1596/1813-9450-7744'},
+  {id: 'chance', by: 'Kulldorff et al. (2005)', title: 'A Space–Time Permutation Scan Statistic for Disease Outbreak Detection', in: 'PLoS Medicine', link: 'https://doi.org/10.1371/journal.pmed.0020059'},
+  {id: 'tries', by: 'Menyhart, Weltz, Győrffy (2021)', title: 'MultipleTesting.com: A tool for life science researchers for multiple hypothesis testing correction', in: 'PLOS ONE', link: 'https://doi.org/10.1371/journal.pone.0245824'},
+  {id: 'trend', by: 'Lu, Carbone, Gao (2017)', title: 'Detrending crop yield data for spatial visualization of drought impacts in the United States, 1895–2014', in: 'accepted manuscript, NOAA repository', link: 'https://repository.library.noaa.gov/view/noaa/48467'}] as const
+export const text = {
+  en: {
+    title: 'Data and research',
+    lead: 'A test needs two things: a yearly number, which you bring, and a record of how much of the crop was lost each year. Here is where the loss records come from, and which rain and satellite data the project has used in its own study. Each keeps the terms of its source.',
+    more: 'Source and terms of use', toPapers: 'Research', papersLead: 'The calculation leans on these published works. Where the project differs from them, or chose something itself, the page Method says so.',
+    uses: {rib: 'The score: 0 is as good as no insurance, 1 as good as a contract that pays by the true loss.', kapphan: 'The payment that rises in a straight line, and how strongly the farmer in the calculation fears a bad year.', morsink: 'Counting the bad years in which no money comes.', chance: 'Shuffling the years to see how often luck alone does as well.', tries: 'The correction when several versions were tried.', trend: 'Taking a slow change over the years out of the records. The page does not use it yet.'} as Record<string, string>,
+    labels: {years: 'Years', from: 'Source', terms: 'Terms of use', care: 'Before you use it'},
+    groups: [
+      {title: 'Loss records you can choose in the test', intro: `In both countries loss is the part of the planted area that was not harvested, in percent. It can have many causes, such as drought, flood, pests, war or low prices, so it must not be read as loss from drought. A field that was harvested with a poor yield does not count as lost. A few regions are left out on purpose, so that an index can later be tested on data nobody has tuned on.`, entries: [
+        {id: 'brazil', name: 'Brazil', what: `Soybean, maize, rice and beans by state. ${regions('Brazil')} states can be chosen.`, years: '1988 to 2025', from: 'IBGE, Produção Agrícola Municipal (PAM), table 1612; the loss was calculated in this project', link: URL.brazil, terms: 'The Brazilian open-data portal lists the survey as “Public Domain”. The terms on the site of IBGE itself could not be read yet.', care: 'Only maize and beans, mostly in the Northeast, have enough bad years to test an index. The figures are estimates by local agents, not measurements.'},
+        {id: 'sudan', name: 'Sudan', what: `Sorghum, millet, sesame and groundnut without irrigation. ${regions('Sudan')} regions can be chosen.`, years: '1990 to 2023, with gaps', from: 'Ministry of Agriculture of Sudan and FAO/WFP missions, collected by FEWS NET, from HarvestStat Africa (Lee et al. 2025, Scientific Data 12, 690)', link: URL.sudan, terms: 'HarvestStat Africa offers it for “free and unrestricted use”. The terms on the site of FEWS NET could not be read yet.', care: 'Part of the planted area is lost even in normal years. Fighting can raise the loss without any lack of rain, and many figures are round estimates.'}]},
+      {title: 'Loss record of Thailand', intro: 'It was used in the first study of the project and comes with the command, for ten provinces. It is not on this page, because it may not be used commercially.', entries: [
+        {id: 'thailand', name: 'Rice in the main season, by province', what: 'Planted and harvested area. The loss was calculated from them.', years: '1981 to 2024', from: 'Office of Agricultural Economics, Thailand', link: URL.thailand, terms: 'CC BY-NC: name the source, no commercial use.'}]},
+      {title: 'Rain and satellite data', intro: 'The project’s study of rice in north-east Thailand worked with these. They are not part of this page. If you need a yearly number for your own region, the first four cover far more of the world than Thailand and are a place to begin.', entries: [
+        {id: 'chirps', name: 'CHIRPS v3', what: 'Rain, from satellites and stations.', years: '1981 to 2024 used here', from: BY.chirps, link: URL.chirps, terms: 'To be cited. The terms at the source have not been read yet.'},
+        {id: 'power', name: 'NASA POWER', what: 'Daily rain from a weather model that is corrected with measurements (MERRA-2).', years: '1981 to 2024 used here', from: BY.power, link: URL.power, terms: 'NASA asks for the sentence given here as the source.'},
+        {id: 'era5', name: 'ERA5-Land', what: 'Rain and water in the soil, from a land model driven by past weather.', years: '1981 to 2024 used here', from: BY.era5, link: URL.era5, terms: 'CC BY 4.0: name the source and say what was changed. Here the rain was summed to 5-day totals.'},
+        {id: 'star', name: 'Vegetation health', what: 'Greenness of plants and warmth of the ground, seen by satellite, week by week.', years: '1982 to 2024 used here', from: BY.star, link: URL.star, terms: 'The terms at the source have not been read yet.'},
+        {id: 'ghcn', name: 'Weather stations', what: 'Daily rain measured at ten stations in north-east Thailand, to compare the other rain data with.', years: '1981 to 2024 used here', from: BY.ghcn, link: URL.ghcn, terms: 'NOAA asks to be cited. No explicit licence was found.'}]},
+    ] as Group[],
+    end: 'More on each record, with the checks that were made, is in the folder `countries` and in `README.md` of the repository. The code of the project is under the MIT licence, which does not cover the data.',
+  },
+  th: {
+    title: 'ข้อมูลและงานวิจัย',
+    lead: 'การทดสอบใช้สองอย่าง คือตัวเลขประจำปีที่คุณเตรียมมา และบันทึกว่าแต่ละปีพืชผลเสียหายเท่าไร หน้านี้บอกว่าข้อมูลความเสียหายมาจากไหน และโครงการนี้ใช้ข้อมูลฝนและดาวเทียมชุดใดในการศึกษาของตัวเอง ข้อมูลแต่ละชุดใช้เงื่อนไขของแหล่งที่มา',
+    more: 'ที่มาและเงื่อนไขการใช้', toPapers: 'งานวิจัย', papersLead: 'วิธีคำนวณอาศัยงานที่ตีพิมพ์แล้วเหล่านี้ ส่วนไหนที่โครงการทำต่างออกไปหรือเลือกเอง มีบอกไว้ในหน้าวิธีคิด',
+    uses: {rib: 'ใช้เป็นแนวของคะแนน โดย 0 คือดีเท่ากับไม่มีประกัน และ 1 คือดีเท่ากับสัญญาที่จ่ายตามความเสียหายจริง', kapphan: 'ใช้กับการจ่ายเงินที่เพิ่มขึ้นเป็นเส้นตรง และระดับความกลัวปีที่แย่ของเกษตรกรในการคำนวณ', morsink: 'ใช้เป็นแนวในการนับปีเสียหายหนักที่ไม่ได้รับเงิน', chance: 'ใช้วิธีสลับปีแบบสุ่ม เพื่อดูว่าโชคอย่างเดียวทำได้ดีเท่ากันบ่อยแค่ไหน', tries: 'ใช้ปรับตัวเลขเมื่อลองมาแล้วหลายแบบ', trend: 'ใช้ตัดการเปลี่ยนแปลงช้า ๆ ตามปีออกจากข้อมูล แต่หน้าเว็บยังไม่ได้ใช้วิธีนี้'} as Record<string, string>,
+    labels: {years: 'ปี', from: 'ที่มา', terms: 'เงื่อนไขการใช้', care: 'ควรรู้ก่อนใช้'},
+    groups: [
+      {title: 'ข้อมูลความเสียหายที่เลือกได้ในหน้าทดสอบ', intro: 'ทั้งสองประเทศวัดความเสียหายเป็นร้อยละของพื้นที่ปลูกที่ไม่ได้เก็บเกี่ยว ซึ่งเกิดได้จากหลายสาเหตุ เช่น แล้ง น้ำท่วม ศัตรูพืช สงคราม หรือราคาตกต่ำ จึงไม่ใช่ความเสียหายจากภัยแล้งอย่างเดียว ส่วนแปลงที่เก็บเกี่ยวได้แต่ผลผลิตน้อยไม่ถูกนับว่าเสียหาย มีบางพื้นที่ที่ตั้งใจเก็บไว้ เพื่อใช้ทดสอบดัชนีภายหลังกับข้อมูลที่ยังไม่มีใครใช้ปรับแต่ง', entries: [
+        {id: 'brazil', name: 'บราซิล', what: `ถั่วเหลือง ข้าวโพด ข้าว และถั่วเมล็ดแห้ง แยกตามรัฐ เลือกได้ ${regions('Brazil')} รัฐ`, years: '1988 ถึง 2025', from: 'IBGE, Produção Agrícola Municipal (PAM) ตาราง 1612 โครงการนี้คำนวณความเสียหายเอง', link: URL.brazil, terms: 'เว็บข้อมูลเปิดของบราซิลระบุว่าเป็น “Public Domain” (สาธารณสมบัติ) แต่ยังอ่านเงื่อนไขในเว็บของ IBGE เองไม่ได้', care: 'มีเพียงข้าวโพดกับถั่วเมล็ดแห้ง ซึ่งส่วนใหญ่อยู่ในภาคตะวันออกเฉียงเหนือของบราซิล ที่มีปีเสียหายมากพอจะทดสอบดัชนีได้ ตัวเลขเป็นค่าประมาณของเจ้าหน้าที่ในพื้นที่ ไม่ใช่ค่าที่วัดจริง'},
+        {id: 'sudan', name: 'ซูดาน', what: `ข้าวฟ่าง ข้าวฟ่างไข่มุก งา และถั่วลิสง ที่ปลูกโดยไม่ใช้ชลประทาน เลือกได้ ${regions('Sudan')} พื้นที่`, years: '1990 ถึง 2023 บางปีไม่มีข้อมูล', from: 'กระทรวงเกษตรซูดานและคณะสำรวจของ FAO/WFP รวบรวมโดย FEWS NET นำมาจาก HarvestStat Africa (Lee et al. 2025, Scientific Data 12, 690)', link: URL.sudan, terms: 'HarvestStat Africa ให้ใช้ได้ฟรีและไม่จำกัด แต่ยังอ่านเงื่อนไขในเว็บของ FEWS NET ไม่ได้', care: 'แม้ในปีปกติก็มีพื้นที่ปลูกส่วนหนึ่งที่ไม่ได้เก็บเกี่ยว การสู้รบทำให้ความเสียหายสูงขึ้นได้ทั้งที่ฝนไม่ขาด และตัวเลขหลายตัวเป็นค่าประมาณแบบปัดเศษ'}]},
+      {title: 'ข้อมูลความเสียหายของไทย', intro: 'ใช้ในการศึกษาแรกของโครงการ และมีมากับคำสั่งให้ใช้ได้สิบจังหวัด แต่ไม่มีในหน้าเว็บนี้ เพราะห้ามใช้เชิงพาณิชย์', entries: [
+        {id: 'thailand', name: 'ข้าวนาปีรายจังหวัด', what: 'เนื้อที่เพาะปลูกและเนื้อที่เก็บเกี่ยว ซึ่งนำมาคำนวณเป็นความเสียหาย', years: '1981 ถึง 2024 (พ.ศ. 2524 ถึง 2567)', from: 'สำนักงานเศรษฐกิจการเกษตร', link: URL.thailand, terms: 'CC BY-NC คือต้องบอกที่มา และห้ามใช้เชิงพาณิชย์'}]},
+      {title: 'ข้อมูลฝนและดาวเทียม', intro: 'โครงการใช้ข้อมูลเหล่านี้ศึกษาข้าวในภาคอีสาน แต่ไม่มีอยู่ในหน้าเว็บนี้ ถ้าคุณกำลังหาตัวเลขประจำปีของพื้นที่ตัวเอง สี่ชุดแรกมีข้อมูลกว้างกว่าประเทศไทยมาก จึงเป็นจุดเริ่มต้นได้', entries: [
+        {id: 'chirps', name: 'CHIRPS v3', what: 'ฝน จากดาวเทียมและสถานีวัด', years: 'ที่นี่ใช้ปี 1981 ถึง 2024', from: BY.chirps, link: URL.chirps, terms: 'ต้องอ้างอิงที่มา ยังไม่ได้อ่านเงื่อนไขที่ต้นทาง'},
+        {id: 'power', name: 'NASA POWER', what: 'ฝนรายวันจากแบบจำลองอากาศที่ปรับแก้ด้วยค่าที่วัดได้ (MERRA-2)', years: 'ที่นี่ใช้ปี 1981 ถึง 2024', from: BY.power, link: URL.power, terms: 'NASA ขอให้ใช้ข้อความภาษาอังกฤษข้างบนเป็นที่มา'},
+        {id: 'era5', name: 'ERA5-Land', what: 'ฝนและน้ำในดิน จากแบบจำลองผิวดินที่คำนวณจากสภาพอากาศในอดีต', years: 'ที่นี่ใช้ปี 1981 ถึง 2024', from: BY.era5, link: URL.era5, terms: 'CC BY 4.0 คือต้องบอกที่มาและบอกว่าแก้ไขอะไร ที่นี่รวมฝนเป็นช่วงละ 5 วัน'},
+        {id: 'star', name: 'Vegetation health', what: 'ความเขียวของพืชและความร้อนของผิวดินที่เห็นจากดาวเทียม รายสัปดาห์', years: 'ที่นี่ใช้ปี 1982 ถึง 2024', from: BY.star, link: URL.star, terms: 'ยังไม่ได้อ่านเงื่อนไขที่ต้นทาง'},
+        {id: 'ghcn', name: 'สถานีตรวจอากาศ', what: 'ฝนรายวันที่วัดจริงในภาคอีสานสิบสถานี ใช้เทียบกับข้อมูลฝนชุดอื่น', years: 'ที่นี่ใช้ปี 1981 ถึง 2024', from: BY.ghcn, link: URL.ghcn, terms: 'NOAA ขอให้อ้างอิงที่มา และยังไม่พบข้อความสัญญาอนุญาตที่ชัดเจน'}]},
+    ] as Group[],
+    end: 'รายละเอียดของแต่ละชุดและสิ่งที่ตรวจแล้วอยู่ในโฟลเดอร์ `countries` และไฟล์ `README_TH.md` ใน repository ส่วนโค้ดของโครงการใช้สัญญาอนุญาต MIT ซึ่งไม่ครอบคลุมข้อมูล',
+  },
+}
+export function Data({lang}: Props) {
+  const t = text[lang]
+  return <Page title={t.title} lead={<p>{t.lead}</p>}>
+    {t.groups.map(g => <Section key={g.title} title={g.title}><p className="text-muted-foreground">{g.intro}</p><div className="grid gap-3 pt-1 sm:grid-cols-2">{g.entries.map(e => <article key={e.id} className="pane flex flex-col rounded-2xl px-5 py-4">
+      <h3 className="text-lg font-semibold">{e.name}</h3><p className="mb-1">{e.what}</p><p className="text-muted-foreground mb-3 text-sm">{e.years}</p>
+      <More label={t.more} className="mt-auto"><dl className="space-y-2">{([['from', <Out key="from" href={e.link}>{e.from}</Out>], ['terms', e.terms], ['care', e.care]] as const).map(([k, v]) => v && <div key={k}><dt className="text-foreground font-medium">{t.labels[k]}</dt><dd>{v}</dd></div>)}</dl></More>
+    </article>)}</div></Section>)}
+    <Section title={t.toPapers}><p className="text-muted-foreground">{t.papersLead}</p><ol className="space-y-3 pt-1">{PAPERS.map(p => <li key={p.id} className="pane rounded-2xl px-5 py-4"><p className="font-semibold">{t.uses[p.id]}</p><p className="mt-1.5 text-sm"><span className="text-muted-foreground">{p.by} </span><Out href={p.link}>{p.title}</Out><span className="text-muted-foreground">. {p.in}</span></p></li>)}</ol></Section>
+    <p className="text-muted-foreground max-w-[72ch] text-sm"><Mixed text={t.end} /></p>
+  </Page>
+}

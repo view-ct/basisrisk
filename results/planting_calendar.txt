@@ -1,0 +1,9 @@
+Planting only. No loss and no rain was read.
+
+Provinces: 77.
+By role: korat 1, training 9, heldout 10, new 57.
+South: 14 south, 63 not south.
+Inside the box (lon 97-106, lat 11.5-20.75): 62 inside, 15 not inside.
+Provinces with fewer than 44 planted years (5), with first year: บึงกาฬ 2011, มุกดาหาร 1982, สระแก้ว 1994, หนองบัวลำภู 1994, อำนาจเจริญ 1994.
+Provinces not south by median planting month 2015-2024: may 5, jun 32, jul 20, aug 6.
+Ten provinces with the most odd years (percentages not summing to 99-101): สงขลา 23, นครศรีธรรมราช 21, พัทลุง 15, นราธิวาส 14, ยะลา 11, ตรัง 2, กระบี่ 0, กรุงเทพมหานคร 0, กาญจนบุรี 0, กาฬสินธุ์ 0.

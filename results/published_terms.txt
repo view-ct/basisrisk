@@ -1,0 +1,37 @@
+Terms published for Khon Kaen (Sompo Japan and BAAC, example of 2010-2012), made for station rain. Descriptive; nothing was tuned; no test.
+
+b. Khon Kaen, 1981-2024 (44 years). Payment is a share of the loan.
+CHIRPS: July below 100 mm 2, Aug-Sep below 220 mm 0, Aug-Sep 220 to below 320 mm 3; paid in 5 years; mean payment 0.0148 (95% interval 0.0034 to 0.0284); minus 0.0575 = -0.0427
+POWER: July below 100 mm 3, Aug-Sep below 220 mm 0, Aug-Sep 220 to below 320 mm 3; paid in 6 years; mean payment 0.0170 (95% interval 0.0057 to 0.0307); minus 0.0575 = -0.0405
+ERA5-Land: July below 100 mm 3, Aug-Sep below 220 mm 0, Aug-Sep 220 to below 320 mm 4; paid in 7 years; mean payment 0.0205 (95% interval 0.0080 to 0.0352); minus 0.0575 = -0.0370
+
+c. Khon Kaen: years in which the three datasets do not give the same payment (July mm / Aug-Sep mm / payment).
+1985: CHIRPS 119.2 / 404.6 / 0.00; POWER 139.8 / 303.7 / 0.15; ERA5-Land 133.9 / 411.9 / 0.00
+1987: CHIRPS 105.8 / 488.0 / 0.00; POWER 111.5 / 503.9 / 0.00; ERA5-Land 86.3 / 599.8 / 0.10
+1997: CHIRPS 160.0 / 318.7 / 0.15; POWER 198.5 / 327.6 / 0.00; ERA5-Land 200.4 / 330.2 / 0.00
+2001: CHIRPS 127.1 / 505.6 / 0.00; POWER 128.5 / 529.8 / 0.00; ERA5-Land 95.1 / 395.3 / 0.10
+2002: CHIRPS 74.2 / 630.3 / 0.10; POWER 95.2 / 579.8 / 0.10; ERA5-Land 142.9 / 713.3 / 0.00
+2004: CHIRPS 267.2 / 340.1 / 0.00; POWER 268.9 / 330.8 / 0.00; ERA5-Land 217.2 / 299.2 / 0.15
+2012: CHIRPS 117.9 / 445.3 / 0.00; POWER 97.5 / 387.5 / 0.10; ERA5-Land 118.6 / 522.8 / 0.00
+2018: CHIRPS 202.2 / 328.0 / 0.00; POWER 202.5 / 322.8 / 0.00; ERA5-Land 258.7 / 313.4 / 0.15
+Years that differ: 8 of 44.
+
+d. Illustrative: these terms are documented for Khon Kaen only. Years paid (of 44) and mean payment.
+Nakhon Ratchasima: CHIRPS 7, 0.0182; POWER 2, 0.0057; ERA5-Land 6, 0.0170
+Loei: CHIRPS 1, 0.0023; POWER 7, 0.0205; ERA5-Land 1, 0.0034
+Sakon Nakhon: CHIRPS 0, 0.0000; POWER 0, 0.0000; ERA5-Land 0, 0.0000
+Yasothon: CHIRPS 1, 0.0034; POWER 1, 0.0034; ERA5-Land 0, 0.0000
+Si Sa Ket: CHIRPS 0, 0.0000; POWER 2, 0.0057; ERA5-Land 0, 0.0000
+Surin: CHIRPS 0, 0.0000; POWER 2, 0.0057; ERA5-Land 0, 0.0000
+Buri Ram: CHIRPS 1, 0.0023; POWER 1, 0.0034; ERA5-Land 5, 0.0148
+Maha Sarakham: CHIRPS 4, 0.0125; POWER 2, 0.0057; ERA5-Land 7, 0.0216
+Kalasin: CHIRPS 0, 0.0000; POWER 0, 0.0000; ERA5-Land 0, 0.0000
+Nine training provinces pooled (396 province-years): paid by all three 5, by exactly two 7, by exactly one 24, by none 360.
+
+e. Against loss: damaged years are the 9 with the largest loss per province. Chance is the sum over provinces of paid x 9 / 44.
+Khon Kaen, CHIRPS: paid 5, hits 1, expected by chance 1.0
+Khon Kaen, POWER: paid 6, hits 2, expected by chance 1.2
+Khon Kaen, ERA5-Land: paid 7, hits 1, expected by chance 1.4
+Nine training provinces pooled, CHIRPS: paid 12, hits 4, expected by chance 2.5
+Nine training provinces pooled, POWER: paid 21, hits 7, expected by chance 4.3
+Nine training provinces pooled, ERA5-Land: paid 20, hits 6, expected by chance 4.1

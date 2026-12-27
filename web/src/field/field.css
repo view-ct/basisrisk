@@ -1,0 +1,5 @@
+@import "../bench/bench.css";
+@source not "../bench";
+@source "./";
+/* The panels lie on a moving picture: nearly solid instead of blurred, because blurring it again in every frame is slow */
+#root [data-slot=card]{backdrop-filter:none;background:color-mix(in oklab,var(--popover) 90%,transparent)}

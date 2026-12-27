@@ -1,0 +1,2 @@
+I1_total_JulOct: burn cost 0.140 years paid 9 hit worst9 4 hit loss>10% 6
+I3_dry_run: burn cost 0.148 years paid 9 hit worst9 3 hit loss>10% 7

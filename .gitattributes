@@ -1,0 +1,2 @@
+# The tests compare these files byte by byte with what the script writes, also on Windows
+examples/*.csv text eol=lf

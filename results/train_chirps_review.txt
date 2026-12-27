@@ -1,0 +1,11 @@
+mean rho, second method {'I1': -0.037, 'I2': -0.197, 'I3': -0.173, 'I4': -0.081, 'I5': -0.208}
+permutation, another seed: adjusted p {'I1': 0.6364, 'I2': 0.026, 'I3': 0.0551, 'I4': 0.3948, 'I5': 0.0169}
+circular shifts (smallest possible p 0.023): adjusted p {'I1': 0.682, 'I2': 0.136, 'I3': 0.159, 'I4': 0.455, 'I5': 0.091}
+I2 mean rho: leave one province out -0.218 to -0.171; leave one year out -0.224 to -0.164
+I5 mean rho: leave one province out -0.231 to -0.180; leave one year out -0.235 to -0.181
+year-on-year changes, mean rho {'I1': -0.029, 'I2': -0.128, 'I3': -0.14, 'I4': -0.056, 'I5': -0.145}
+hits, total rain, CHIRPS own terms: 27
+hits, total rain, POWER own terms: 31
+hits, dry run, CHIRPS own terms: 17
+hits, dry run, POWER own terms: 17
+mean Jul-Oct rain mm (CHIRPS, POWER) {'Loei': (858, 725), 'Sakon Nakhon': (1140, 940), 'Yasothon': (963, 907), 'Si Sa Ket': (1024, 933), 'Surin': (965, 852), 'Buri Ram': (856, 818), 'Maha Sarakham': (826, 811), 'Kalasin': (929, 868), 'Khon Kaen': (785, 750)}

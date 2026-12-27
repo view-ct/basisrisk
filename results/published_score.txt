@@ -1,0 +1,41 @@
+For information. Made-up data: 1000 records of 44 years; r = how closely the index follows what drives the loss.
+The published program itself was not run; their paper uses a fixed deductible of 23% and livestock losses.
+
+tool = the score of this tool: the contract costs the same as the contract on the true loss.
+published = after Kenduiywo et al. 2021: a straight line from index to loss, payment above the 80th percentile of
+loss (our deductible in place of theirs), and each contract costs what it pays.
+add = addition to the premium (0.10 = 10% above the average payment). none = records without a meaningful score
+(the contract on the true loss gains nothing); the other columns leave them out. never = share of records whose
+contract never pays. diff = |score - score of the way tool at add 0| (median, 95th percentile).
+
+   r   add way         none  median score   share above 0       never  median diff   95th diff
+ 0.0  0.00 tool           0        -0.345           0.078       0.000        0.000       0.000
+ 0.0  0.00 published      0        +0.000           0.060       0.765        0.346       0.631
+ 0.0  0.10 tool           0        -1.152           0.006       0.000        0.770       1.909
+ 0.0  0.10 published      0        +0.000           0.014       0.765        0.344       0.621
+ 0.0  0.25 tool         373        -5.838           0.000       0.000        5.500      55.268
+ 0.0  0.25 published    373        +0.000           0.003       0.765        0.323       0.609
+ 0.3  0.00 tool           0        -0.095           0.382       0.000        0.000       0.000
+ 0.3  0.00 published      0        +0.000           0.249       0.470        0.194       0.480
+ 0.3  0.10 tool           0        -0.759           0.088       0.000        0.631       1.698
+ 0.3  0.10 published      0        +0.000           0.118       0.470        0.191       0.503
+ 0.3  0.25 tool         373        -4.574           0.016       0.000        4.479      45.435
+ 0.3  0.25 published    373        -0.017           0.032       0.470        0.258       1.776
+ 0.6  0.00 tool           0        +0.296           0.850       0.000        0.000       0.000
+ 0.6  0.00 published      0        +0.054           0.807       0.056        0.221       0.480
+ 0.6  0.10 tool           0        -0.157           0.393       0.000        0.422       1.275
+ 0.6  0.10 published      0        +0.003           0.520       0.056        0.260       0.526
+ 0.6  0.25 tool         373        -2.624           0.085       0.000        2.813      30.688
+ 0.6  0.25 published    373        -0.241           0.230       0.056        0.587       3.907
+ 0.9  0.00 tool           0        +0.757           1.000       0.000        0.000       0.000
+ 0.9  0.00 published      0        +0.417           0.996       0.002        0.315       0.551
+ 0.9  0.10 tool           0        +0.605           0.952       0.000        0.136       0.524
+ 0.9  0.10 published      0        +0.410           0.980       0.002        0.330       0.571
+ 0.9  0.25 tool         373        -0.165           0.442       0.000        0.913      11.110
+ 0.9  0.25 published    373        +0.413           0.802       0.002        0.411       3.135
+
+Spearman rank correlation between the scores of the two ways at add 0:
+r = 0.0: -0.028 (1000 records)
+r = 0.3: 0.210 (1000 records)
+r = 0.6: 0.670 (1000 records)
+r = 0.9: 0.599 (1000 records)

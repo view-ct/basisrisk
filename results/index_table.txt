@@ -1,0 +1,48 @@
+Training provinces only, already seen; exploratory. 3 further indices tried (D, H, C).
+Nine training provinces, 42 years (1982-2024 without 1994). Loss = 1 - harvested/planted (all causes).
+Trigger 80th, exit 95th percentile; year t is judged with terms from the other 41 years. High index = bad.
+VCI and TCI are not rows: they are scaled with the whole record, later years included, and within a province and
+week they only rescale SMN and SMT. V, H and C stand for VCI, TCI and VHI.
+Soil water: data not on main, not judged
+(Note by the worker: the soil-water files reached main after this plan was written. They were not read here.)
+
+RIB at fair and equal premium, CRRA 2 (main measure); 95% intervals from 10,000 resamples of whole years, seed 1
+row                                              RIB                95%            RIB - R (95%)   rho 1   rho 3
+T: total rain Jul-Oct (I1), CHIRPS            +0.000   -0.595 to +0.310 -0.113 (-0.580 to +0.310)  -0.019  +0.018
+R: driest 30 days (I2), CHIRPS [baseline]     +0.113   -0.465 to +0.407                           +0.099  +0.127
+V: greenness, -SMN                            -0.260   -0.788 to +0.024 -0.373 (-1.056 to +0.302)  -0.279  -0.242
+D: greenness, -SMN, trend removed             -0.250   -0.762 to +0.021 -0.363 (-1.035 to +0.294)  -0.270  -0.233
+H: warm surface, SMT                          -0.241   -0.946 to +0.068 -0.354 (-0.776 to -0.111)  -0.263  -0.220
+C: z(-SMN) and z(SMT), mean                   -0.454   -0.999 to -0.271 -0.567 (-1.090 to -0.172)  -0.479  -0.432
+M: half R + half V                            +0.121   -0.123 to +0.325 +0.008 (-0.176 to +0.448)  +0.112  +0.129
+ceiling: pays on province loss                +1.000   +1.000 to +1.000 +0.887 (+0.593 to +1.465)  +1.000  +1.000
+The ceiling pays on province loss. A farmer's own basis risk is larger and cannot be measured here.
+RIB 0 is as good as no insurance; random payments lie below 0.
+Resamples with a pooled denominator <= 0, left out: 0 of 10000
+
+Counts. Worst = the 9 years with the largest loss in each province (81 province-years). Chance = paid x 9/42.
+row                                           paid  hits  chance  hit score worst unpaid money not worst  loss var. left
+T: total rain Jul-Oct (I1), CHIRPS              81    32    17.4     +0.230        0.605           0.529           0.942
+R: driest 30 days (I2), CHIRPS [baseline]       81    34    17.4     +0.262        0.580           0.539           0.857
+V: greenness, -SMN                              81    22    17.4     +0.073        0.728           0.689           0.976
+D: greenness, -SMN, trend removed               81    21    17.4     +0.057        0.741           0.693           0.980
+H: warm surface, SMT                            81    23    17.4     +0.089        0.716           0.753           0.968
+C: z(-SMN) and z(SMT), mean                     81    19    17.4     +0.026        0.765           0.789           0.992
+M: half R + half V                             153    52    32.8          -        0.358           0.611           0.886
+ceiling: pays on province loss                  81    81    17.4     +1.000        0.000           0.000           0.269
+M pays small sums in more years, so it has no hit score. "loss var. left" = 1 - mean squared correlation of loss and payment.
+
+The same payments moved to random years (10,000 permutations, seed 2)
+row                                          mean RIB 95th pct        z            p
+T: total rain Jul-Oct (I1), CHIRPS             -0.354   -0.166    +3.27  plain 0.0016
+R: driest 30 days (I2), CHIRPS [baseline]      -0.329   -0.137    +3.98  plain 0.0001
+V: greenness, -SMN                             -0.358   -0.172    +0.91  adjusted 0.4202
+D: greenness, -SMN, trend removed              -0.378   -0.171    +1.07  adjusted 0.3546
+H: warm surface, SMT                           -0.323   -0.131    +0.72  adjusted 0.5071
+C: z(-SMN) and z(SMT), mean                    -0.379   -0.191    -0.68  adjusted 0.9673
+M: half R + half V                             -0.164   -0.031    +3.62  plain 0.0004
+
+Candidate rule (fixed before): V, D, H or C with adjusted p < 0.05 and RIB above R; M only if the 95% interval of
+M - R lies above 0.  -> No candidate
+R was picked as good on these same provinces (33 hits against 17.0 here, 13 against 12.1 on the held-out ones),
+so R looks better here than it is.

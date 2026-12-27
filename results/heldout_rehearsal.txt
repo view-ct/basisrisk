@@ -1,0 +1,36 @@
+REHEARSAL: nine training provinces, CHIRPS, 1981-2024.
+rho by unit
+               I2_driest30d  I5_dry_run_Oct(-)
+Loei                 -0.240             -0.135
+Sakon Nakhon         -0.154             -0.193
+Yasothon             -0.228             -0.389
+Si Sa Ket            -0.124             -0.029
+Surin                -0.022             -0.026
+Buri Ram             -0.190             -0.212
+Maha Sarakham        -0.410             -0.267
+Kalasin              -0.095             -0.188
+Khon Kaen            -0.306             -0.432
+I2_driest30d         mean rho -0.197  permutation p 0.0077 adj 0.0132  circular p 0.0455 adj 0.0909
+I5_dry_run_Oct(-)    mean rho -0.208  permutation p 0.0039 adj 0.0087  circular p 0.0455 adj 0.0455
+
+Wet-year test: mean loss rank, wet only minus neither
+  Loei              +3.410
+  Sakon Nakhon      +5.292
+  Yasothon          +5.400
+  Si Sa Ket         +8.278
+  Surin             +7.282
+  Buri Ram          +8.786
+  Maha Sarakham     +1.557
+  Kalasin           +12.126
+  Khon Kaen         +3.536
+T = +6.185  permutation p 0.0024  circular p 0.0227
+group      unit-years mean loss median loss
+dry only           62      9.46        8.03
+wet only           62      7.49        6.28
+both               19     10.19        7.97
+neither           253      5.29        4.09
+
+Frozen verdicts (notes/05_freeze.md sections 3 and 4)
+REHEARSAL, not a result: I2: weakly supported
+REHEARSAL, not a result: I5: confirmed
+REHEARSAL, not a result: wet years: confirmed

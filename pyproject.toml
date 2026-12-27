@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "basisrisk"
+version = "0.1.0"
+requires-python = ">=3.11"
+# Not "MIT" alone: the package contains the Thai rice data, which are CC BY-NC and not MIT.
+license = "MIT AND LicenseRef-Thai-rice-data-CC-BY-NC"
+license-files = ["LICENSE", "basisrisk/data/LICENCE_NOTE.txt"]
+dependencies = ["numpy", "pandas", "scipy"]
+
+[tool.setuptools]
+packages = ["basisrisk", "basisrisk.data"]
+
+[tool.setuptools.package-data]
+"basisrisk.data" = ["*"]

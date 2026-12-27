@@ -1,0 +1,29 @@
+For information. The tool's levels stay 20% and 5%; no level is recommended here.
+Levels 10/3 = payment starts in the worst 10% of years and is full in the worst 3%; 20/5 and 30/10 likewise.
+
+A. Made-up data: 1000 records of 44 years; r = how closely the index follows what drives the loss.
+diff = how far the score of one record is from its score at 20/5 (median and 95th percentile of |difference|).
+   r  levels  median score   share above 0  paid years  median diff   95th diff
+ 0.0    10/3        -0.592           0.039           5        0.222       0.522
+ 0.0    20/5        -0.345           0.078           9        0.000       0.000
+ 0.0   30/10        -0.222           0.130          14        0.110       0.319
+ 0.3    10/3        -0.312           0.208           5        0.204       0.538
+ 0.3    20/5        -0.095           0.382           9        0.000       0.000
+ 0.3   30/10        +0.019           0.543          14        0.090       0.289
+ 0.6    10/3        +0.119           0.600           5        0.158       0.528
+ 0.6    20/5        +0.296           0.850           9        0.000       0.000
+ 0.6   30/10        +0.317           0.944          14        0.079       0.246
+ 0.9    10/3        +0.702           0.992           5        0.088       0.357
+ 0.9    20/5        +0.757           1.000           9        0.000       0.000
+ 0.9   30/10        +0.663           1.000          14        0.081       0.236
+Records left out (score cannot be worked out), for r = 0, 0.3, 0.6, 0.9: 0, 0, 0, 0; different records in all: 0
+
+B. Records already seen: pooled score (RIB), nine training provinces, 42 years, CHIRPS.
+row                     levels      RIB   paid province-years
+t: total rain             10/3   -0.144                    45
+t: total rain             20/5   +0.000                    81
+t: total rain            30/10   +0.037                   117
+r: driest 30 days         10/3   -0.077                    45
+r: driest 30 days         20/5   +0.113                    81
+r: driest 30 days        30/10   +0.129                   117
+Part B: looked at after the levels 20/5 had been fixed; exploratory, 2 indices at 2 further pairs of levels.
