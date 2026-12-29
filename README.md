@@ -1,5 +1,7 @@
 # basisrisk
 
+[![tests](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml) [![code: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE) [![try it: in your browser](https://img.shields.io/badge/try_it-in_your_browser-blue)](https://view-ct.github.io/basisrisk/)
+
 **Some crop insurance pays whenever one yearly number, such as the season's rain, turns bad, and nobody visits the field. Would yours have paid in the years when the harvest really failed?**
 
 Here you can check that against past years. You bring one number per year (rain, heat, greenness seen by satellite, river level or anything else) and a record of how much of the crop was lost each year. You see in which years the insurance would have paid, whether those were the bad ones, and whether the same payments in years drawn by lot would have done as well.

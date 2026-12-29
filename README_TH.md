@@ -1,5 +1,7 @@
 # basisrisk
 
+[![tests](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml) [![code: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE) [![try it: in your browser](https://img.shields.io/badge/try_it-in_your_browser-blue)](https://view-ct.github.io/basisrisk/)
+
 **ประกันพืชผลบางแบบจ่ายเงินเมื่อตัวเลขประจำปีตัวหนึ่งแย่ลง เช่น ฝนทั้งฤดูน้อยมาก โดยไม่มีใครไปดูแปลง ถ้าใช้ตัวเลขของคุณ เงินจะมาในปีที่ผลผลิตเสียหายจริงหรือเปล่า**
 
 ที่นี่ใช้ตรวจเรื่องนี้กับข้อมูลปีที่ผ่านมา คุณเตรียมตัวเลขมาปีละหนึ่งค่า จะเป็นฝน ความร้อน ความเขียวจากดาวเทียม ระดับน้ำ หรืออย่างอื่นก็ได้ พร้อมบันทึกว่าแต่ละปีพืชผลเสียหายเท่าไร แล้วจะเห็นว่าประกันจะจ่ายในปีไหน ปีเหล่านั้นเป็นปีที่แย่จริงหรือไม่ และถ้าจ่ายเงินเท่ากันแต่จับสลากเลือกปี จะได้ผลดีพอกันหรือเปล่า
