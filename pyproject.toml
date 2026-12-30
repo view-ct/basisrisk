@@ -5,11 +5,29 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "basisrisk"
 version = "0.1.0"
+description = "Does a crop insurance index pay in the right years, or is it just lucky? Test yours against past losses."
+readme = "PYPI.md"
 requires-python = ">=3.11"
+authors = [{name = "view-chulachak"}]
+keywords = ["basis risk", "index insurance", "parametric insurance", "crop insurance", "agriculture", "actuarial"]
 # Not "MIT" alone: the package contains the Thai rice data, which are CC BY-NC and not MIT.
 license = "MIT AND LicenseRef-Thai-rice-data-CC-BY-NC"
 license-files = ["LICENSE", "basisrisk/data/LICENCE_NOTE.txt"]
 dependencies = ["numpy", "pandas", "scipy"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Homepage = "https://view-ct.github.io/basisrisk/"
+Source = "https://github.com/view-ct/basisrisk"
+Issues = "https://github.com/view-ct/basisrisk/issues"
 
 [tool.setuptools]
 packages = ["basisrisk", "basisrisk.data"]

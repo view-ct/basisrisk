@@ -7,6 +7,8 @@ on:
       - "**.py"
       - "pyproject.toml"
       - "pytest.ini"
+      - "PYPI.md"
+      - "MANIFEST.in"
       - "requirements.txt"
       - "basisrisk/**"
       - "examples/**"
@@ -19,6 +21,8 @@ on:
       - "**.py"
       - "pyproject.toml"
       - "pytest.ini"
+      - "PYPI.md"
+      - "MANIFEST.in"
       - "requirements.txt"
       - "basisrisk/**"
       - "examples/**"
@@ -51,3 +55,31 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt pytest-xdist
       - run: python -m pytest -q -n auto --dist loadfile
+
+  install:
+    # What a user gets from "pip install": the built file, in every Python version the project names.
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install build pytest-xdist
+      - run: python -m build --wheel
+      - run: pip install dist/*.whl
+      - name: The example of the README, away from the source folder
+        run: |
+          mkdir /tmp/try && cp examples/my_index.csv /tmp/try && cd /tmp/try
+          python -m basisrisk test my_index.csv --bad low --province "Khon Kaen" --tries 1 | grep "Hits: 1 of the 9 worst years"
+      - name: The tests of the command, against the installed package
+        run: |
+          rm basisrisk/*.py
+          pytest -q -n auto tests/test_package.py tests/test_userdata.py

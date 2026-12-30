@@ -1,0 +1,56 @@
+# Sends a new version to PyPI when a release is published on GitHub.
+# PyPI trusts this file by its name and the environment "pypi": no password or token is stored anywhere.
+name: publish
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: The release tag must name the version in pyproject.toml
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          v=$(python -c "import tomllib;print(tomllib.load(open('pyproject.toml','rb'))['project']['version'])")
+          test "$TAG" = "v$v" || { echo "tag $TAG, version $v"; exit 1; }
+      - run: pip install build twine
+      - run: python -m build
+      - run: twine check --strict dist/*
+      - name: Install the built file and run the example of the README
+        run: |
+          pip install dist/*.whl
+          mkdir /tmp/try && cp examples/my_index.csv /tmp/try && cd /tmp/try
+          python -m basisrisk test my_index.csv --bad low --province "Khon Kaen" --tries 1 | grep "Hits: 1 of the 9 worst years"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dist
+          path: dist/
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: pypi
+      url: https://pypi.org/p/basisrisk
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
