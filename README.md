@@ -1,6 +1,6 @@
 # basisrisk
 
-[![tests](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml) [![code: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE) [![try it: in your browser](https://img.shields.io/badge/try_it-in_your_browser-blue)](https://view-ct.github.io/basisrisk/)
+[![tests](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml) [![python 3.11 to 3.14](https://img.shields.io/badge/python-3.11_%7C_3.12_%7C_3.13_%7C_3.14-blue)](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml) [![code: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE) [![try it: in your browser](https://img.shields.io/badge/try_it-in_your_browser-blue)](https://view-ct.github.io/basisrisk/)
 
 **Some crop insurance pays whenever one yearly number, such as the season's rain, turns bad, and nobody visits the field. Would yours have paid in the years when the harvest really failed?**
 
