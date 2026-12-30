@@ -1,6 +1,6 @@
 # basisrisk
 
-[![tests](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml) [![python 3.11 to 3.14](https://img.shields.io/badge/python-3.11_%7C_3.12_%7C_3.13_%7C_3.14-blue)](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml) [![code: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE) [![try it: in your browser](https://img.shields.io/badge/try_it-in_your_browser-blue)](https://view-ct.github.io/basisrisk/)
+[![tests](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml) [![pypi](https://img.shields.io/pypi/v/basisrisk)](https://pypi.org/project/basisrisk/) [![python 3.11 to 3.14](https://img.shields.io/badge/python-3.11_%7C_3.12_%7C_3.13_%7C_3.14-blue)](https://github.com/view-ct/basisrisk/actions/workflows/tests.yml) [![code: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE) [![try it: in your browser](https://img.shields.io/badge/try_it-in_your_browser-blue)](https://view-ct.github.io/basisrisk/)
 
 **ประกันพืชผลบางแบบจ่ายเงินเมื่อตัวเลขประจำปีตัวหนึ่งแย่ลง เช่น ฝนทั้งฤดูน้อยมาก โดยไม่มีใครไปดูแปลง ถ้าใช้ตัวเลขของคุณ เงินจะมาในปีที่ผลผลิตเสียหายจริงหรือเปล่า**
 
@@ -22,7 +22,13 @@
 ถ้ายังไม่คุ้นกับแนวคิดนี้ `web/dist/field.html` เล่าให้ดูในหนึ่งนาที เป็นแปลงเพาะปลูกหนึ่งแปลงตลอด 44 ปีที่สมมติขึ้น ทั้งปีที่ได้เงินและปีที่ไม่ได้ ดาวน์โหลดด้วยวิธีเดียวกัน และสองหน้านี้กดไปมาหากันได้ถ้าอยู่ในโฟลเดอร์เดียวกัน
 
 ## ทดสอบดัชนีของคุณเอง
-การทดสอบเดียวกันในรูปคำสั่ง ทำงานในเครื่องของคุณเองและไม่ส่งไฟล์ไปที่ไหน เตรียมตัวเลขมาปีละหนึ่งค่า คำสั่งนี้จะเทียบกับความเสียหายของพืชผลในแต่ละปี และเทียบกับการจ่ายเงินเท่ากันแต่สุ่มปี ต้องมี git และ Python 3.11 ขึ้นไป ขั้นตอนนี้ดาวน์โหลดเฉพาะตัวคำสั่งกับไฟล์ตัวอย่าง ไม่ถึง 1 MB
+การทดสอบเดียวกันในรูปคำสั่ง ทำงานในเครื่องของคุณเองและไม่ส่งไฟล์ไปที่ไหน เตรียมตัวเลขมาปีละหนึ่งค่า คำสั่งนี้จะเทียบกับความเสียหายของพืชผลในแต่ละปี และเทียบกับการจ่ายเงินเท่ากันแต่สุ่มปี
+
+ถ้ามี Python 3.11 ขึ้นไป ติดตั้งได้ในบรรทัดเดียว:
+
+    pip install basisrisk
+
+วิธีนี้ไม่ได้แถมไฟล์ตัวอย่างมาด้วย ถ้าอยากลองตัวอย่างข้างล่าง ให้ใช้ git ดึงมาจากที่นี่แทน ขั้นตอนนี้ดาวน์โหลดเฉพาะตัวคำสั่งกับไฟล์ตัวอย่าง ไม่ถึง 1 MB
 
     git clone --depth 1 --filter=blob:none --sparse https://github.com/view-ct/basisrisk basisrisk
     cd basisrisk
